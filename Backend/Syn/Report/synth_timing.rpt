@@ -1,0 +1,472 @@
+Warning: Design 'transceiver_top' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 10
+Design : transceiver_top
+Version: G-2012.06-SP2
+Date   : Thu Dec 13 09:31:32 2018
+****************************************
+
+Operating Conditions: worst_low   Library: NangateOpenCellLibrary_ss0p95vn40c
+Wire Load Model Mode: top
+
+  Startpoint: Rx_link_in[5]
+              (input port clocked by clk)
+  Endpoint: Rx_error (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  transceiver_top    5K_hvratio_1_1        NangateOpenCellLibrary_ss0p95vn40c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.28       0.28 r
+  Rx_link_in[5] (in)                                      0.00       0.28 r
+  u_rx/rx_link_in[5] (rx_top)                             0.00       0.28 r
+  u_rx/u2/data_in[5] (paritycheck)                        0.00       0.28 r
+  u_rx/u2/U12/ZN (XNOR2_X1)                               0.06       0.34 r
+  u_rx/u2/U9/ZN (XNOR2_X1)                                0.06       0.40 r
+  u_rx/u2/U20/Z (XOR2_X1)                                 0.07       0.47 r
+  u_rx/u2/U19/ZN (XNOR2_X1)                               0.06       0.53 r
+  u_rx/u2/U1/ZN (AND4_X1)                                 0.06       0.59 r
+  u_rx/u2/parityiscorrect (paritycheck)                   0.00       0.59 r
+  u_rx/y3/parityiscorrect (headerdecoder)                 0.00       0.59 r
+  u_rx/y3/U6/ZN (AND3_X1)                                 0.05       0.64 r
+  u_rx/y3/U1/ZN (AND4_X1)                                 0.06       0.70 r
+  u_rx/y3/headeriscorrect (headerdecoder)                 0.00       0.70 r
+  u_rx/u1/headeriscorrect (rx_fsm)                        0.00       0.70 r
+  u_rx/u1/U28/ZN (OR3_X1)                                 0.04       0.74 r
+  u_rx/u1/U34/ZN (OAI21_X1)                               0.03       0.76 f
+  u_rx/u1/rx_error (rx_fsm)                               0.00       0.76 f
+  u_rx/rx_error (rx_top)                                  0.00       0.76 f
+  Rx_error (out)                                          0.00       0.77 f
+  data arrival time                                                  0.77
+
+  clock clk (rise edge)                                   1.40       1.40
+  clock network delay (ideal)                             0.00       1.40
+  clock uncertainty                                      -0.35       1.05
+  output external delay                                  -0.28       0.77
+  data required time                                                 0.77
+  --------------------------------------------------------------------------
+  data required time                                                 0.77
+  data arrival time                                                 -0.77
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: Rx_link_in[5]
+              (input port clocked by clk)
+  Endpoint: Rx_valid (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  transceiver_top    5K_hvratio_1_1        NangateOpenCellLibrary_ss0p95vn40c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.28       0.28 r
+  Rx_link_in[5] (in)                                      0.00       0.28 r
+  u_rx/rx_link_in[5] (rx_top)                             0.00       0.28 r
+  u_rx/u2/data_in[5] (paritycheck)                        0.00       0.28 r
+  u_rx/u2/U12/ZN (XNOR2_X1)                               0.06       0.34 r
+  u_rx/u2/U9/ZN (XNOR2_X1)                                0.06       0.40 r
+  u_rx/u2/U20/Z (XOR2_X1)                                 0.07       0.47 r
+  u_rx/u2/U19/ZN (XNOR2_X1)                               0.06       0.53 r
+  u_rx/u2/U1/ZN (AND4_X1)                                 0.06       0.59 r
+  u_rx/u2/parityiscorrect (paritycheck)                   0.00       0.59 r
+  u_rx/y3/parityiscorrect (headerdecoder)                 0.00       0.59 r
+  u_rx/y3/U6/ZN (AND3_X1)                                 0.05       0.64 r
+  u_rx/y3/U1/ZN (AND4_X1)                                 0.06       0.70 r
+  u_rx/y3/headeriscorrect (headerdecoder)                 0.00       0.70 r
+  u_rx/u1/headeriscorrect (rx_fsm)                        0.00       0.70 r
+  u_rx/u1/U35/ZN (NAND2_X1)                               0.03       0.74 f
+  u_rx/u1/U6/ZN (NAND2_X1)                                0.02       0.76 r
+  u_rx/u1/rx_valid (rx_fsm)                               0.00       0.76 r
+  u_rx/rx_valid (rx_top)                                  0.00       0.76 r
+  Rx_valid (out)                                          0.00       0.76 r
+  data arrival time                                                  0.76
+
+  clock clk (rise edge)                                   1.40       1.40
+  clock network delay (ideal)                             0.00       1.40
+  clock uncertainty                                      -0.35       1.05
+  output external delay                                  -0.28       0.77
+  data required time                                                 0.77
+  --------------------------------------------------------------------------
+  data required time                                                 0.77
+  data arrival time                                                 -0.76
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.01
+
+
+  Startpoint: Rx_link_in[5]
+              (input port clocked by clk)
+  Endpoint: Rx_data[0] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  transceiver_top    5K_hvratio_1_1        NangateOpenCellLibrary_ss0p95vn40c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.28       0.28 r
+  Rx_link_in[5] (in)                                      0.00       0.28 r
+  u_rx/rx_link_in[5] (rx_top)                             0.00       0.28 r
+  u_rx/u2/data_in[5] (paritycheck)                        0.00       0.28 r
+  u_rx/u2/U12/ZN (XNOR2_X1)                               0.06       0.34 r
+  u_rx/u2/U9/ZN (XNOR2_X1)                                0.06       0.40 r
+  u_rx/u2/U20/Z (XOR2_X1)                                 0.07       0.47 r
+  u_rx/u2/U19/ZN (XNOR2_X1)                               0.06       0.53 r
+  u_rx/u2/U1/ZN (AND4_X1)                                 0.06       0.59 r
+  u_rx/u2/parityiscorrect (paritycheck)                   0.00       0.59 r
+  u_rx/U1/Z (CLKBUF_X1)                                   0.05       0.64 r
+  u_rx/u1/parityiscorrect (rx_fsm)                        0.00       0.64 r
+  u_rx/u1/U22/ZN (NAND2_X2)                               0.06       0.70 f
+  u_rx/u1/U26/ZN (NOR2_X1)                                0.04       0.74 r
+  u_rx/u1/rx_data[0] (rx_fsm)                             0.00       0.74 r
+  u_rx/rx_data[0] (rx_top)                                0.00       0.74 r
+  Rx_data[0] (out)                                        0.00       0.74 r
+  data arrival time                                                  0.74
+
+  clock clk (rise edge)                                   1.40       1.40
+  clock network delay (ideal)                             0.00       1.40
+  clock uncertainty                                      -0.35       1.05
+  output external delay                                  -0.28       0.77
+  data required time                                                 0.77
+  --------------------------------------------------------------------------
+  data required time                                                 0.77
+  data arrival time                                                 -0.74
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+  Startpoint: Rx_link_in[5]
+              (input port clocked by clk)
+  Endpoint: Rx_data[1] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  transceiver_top    5K_hvratio_1_1        NangateOpenCellLibrary_ss0p95vn40c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.28       0.28 r
+  Rx_link_in[5] (in)                                      0.00       0.28 r
+  u_rx/rx_link_in[5] (rx_top)                             0.00       0.28 r
+  u_rx/u2/data_in[5] (paritycheck)                        0.00       0.28 r
+  u_rx/u2/U12/ZN (XNOR2_X1)                               0.06       0.34 r
+  u_rx/u2/U9/ZN (XNOR2_X1)                                0.06       0.40 r
+  u_rx/u2/U20/Z (XOR2_X1)                                 0.07       0.47 r
+  u_rx/u2/U19/ZN (XNOR2_X1)                               0.06       0.53 r
+  u_rx/u2/U1/ZN (AND4_X1)                                 0.06       0.59 r
+  u_rx/u2/parityiscorrect (paritycheck)                   0.00       0.59 r
+  u_rx/U1/Z (CLKBUF_X1)                                   0.05       0.64 r
+  u_rx/u1/parityiscorrect (rx_fsm)                        0.00       0.64 r
+  u_rx/u1/U22/ZN (NAND2_X2)                               0.06       0.70 f
+  u_rx/u1/U4/ZN (NOR2_X1)                                 0.04       0.74 r
+  u_rx/u1/rx_data[1] (rx_fsm)                             0.00       0.74 r
+  u_rx/rx_data[1] (rx_top)                                0.00       0.74 r
+  Rx_data[1] (out)                                        0.00       0.74 r
+  data arrival time                                                  0.74
+
+  clock clk (rise edge)                                   1.40       1.40
+  clock network delay (ideal)                             0.00       1.40
+  clock uncertainty                                      -0.35       1.05
+  output external delay                                  -0.28       0.77
+  data required time                                                 0.77
+  --------------------------------------------------------------------------
+  data required time                                                 0.77
+  data arrival time                                                 -0.74
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+  Startpoint: Rx_link_in[5]
+              (input port clocked by clk)
+  Endpoint: Rx_data[2] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  transceiver_top    5K_hvratio_1_1        NangateOpenCellLibrary_ss0p95vn40c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.28       0.28 r
+  Rx_link_in[5] (in)                                      0.00       0.28 r
+  u_rx/rx_link_in[5] (rx_top)                             0.00       0.28 r
+  u_rx/u2/data_in[5] (paritycheck)                        0.00       0.28 r
+  u_rx/u2/U12/ZN (XNOR2_X1)                               0.06       0.34 r
+  u_rx/u2/U9/ZN (XNOR2_X1)                                0.06       0.40 r
+  u_rx/u2/U20/Z (XOR2_X1)                                 0.07       0.47 r
+  u_rx/u2/U19/ZN (XNOR2_X1)                               0.06       0.53 r
+  u_rx/u2/U1/ZN (AND4_X1)                                 0.06       0.59 r
+  u_rx/u2/parityiscorrect (paritycheck)                   0.00       0.59 r
+  u_rx/U1/Z (CLKBUF_X1)                                   0.05       0.64 r
+  u_rx/u1/parityiscorrect (rx_fsm)                        0.00       0.64 r
+  u_rx/u1/U22/ZN (NAND2_X2)                               0.06       0.70 f
+  u_rx/u1/U3/ZN (NOR2_X1)                                 0.04       0.74 r
+  u_rx/u1/rx_data[2] (rx_fsm)                             0.00       0.74 r
+  u_rx/rx_data[2] (rx_top)                                0.00       0.74 r
+  Rx_data[2] (out)                                        0.00       0.74 r
+  data arrival time                                                  0.74
+
+  clock clk (rise edge)                                   1.40       1.40
+  clock network delay (ideal)                             0.00       1.40
+  clock uncertainty                                      -0.35       1.05
+  output external delay                                  -0.28       0.77
+  data required time                                                 0.77
+  --------------------------------------------------------------------------
+  data required time                                                 0.77
+  data arrival time                                                 -0.74
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+  Startpoint: Rx_link_in[5]
+              (input port clocked by clk)
+  Endpoint: Rx_data[3] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  transceiver_top    5K_hvratio_1_1        NangateOpenCellLibrary_ss0p95vn40c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.28       0.28 r
+  Rx_link_in[5] (in)                                      0.00       0.28 r
+  u_rx/rx_link_in[5] (rx_top)                             0.00       0.28 r
+  u_rx/u2/data_in[5] (paritycheck)                        0.00       0.28 r
+  u_rx/u2/U12/ZN (XNOR2_X1)                               0.06       0.34 r
+  u_rx/u2/U9/ZN (XNOR2_X1)                                0.06       0.40 r
+  u_rx/u2/U20/Z (XOR2_X1)                                 0.07       0.47 r
+  u_rx/u2/U19/ZN (XNOR2_X1)                               0.06       0.53 r
+  u_rx/u2/U1/ZN (AND4_X1)                                 0.06       0.59 r
+  u_rx/u2/parityiscorrect (paritycheck)                   0.00       0.59 r
+  u_rx/U1/Z (CLKBUF_X1)                                   0.05       0.64 r
+  u_rx/u1/parityiscorrect (rx_fsm)                        0.00       0.64 r
+  u_rx/u1/U22/ZN (NAND2_X2)                               0.06       0.70 f
+  u_rx/u1/U10/ZN (NOR2_X1)                                0.04       0.74 r
+  u_rx/u1/rx_data[3] (rx_fsm)                             0.00       0.74 r
+  u_rx/rx_data[3] (rx_top)                                0.00       0.74 r
+  Rx_data[3] (out)                                        0.00       0.74 r
+  data arrival time                                                  0.74
+
+  clock clk (rise edge)                                   1.40       1.40
+  clock network delay (ideal)                             0.00       1.40
+  clock uncertainty                                      -0.35       1.05
+  output external delay                                  -0.28       0.77
+  data required time                                                 0.77
+  --------------------------------------------------------------------------
+  data required time                                                 0.77
+  data arrival time                                                 -0.74
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+  Startpoint: Rx_link_in[5]
+              (input port clocked by clk)
+  Endpoint: Rx_data[4] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  transceiver_top    5K_hvratio_1_1        NangateOpenCellLibrary_ss0p95vn40c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.28       0.28 r
+  Rx_link_in[5] (in)                                      0.00       0.28 r
+  u_rx/rx_link_in[5] (rx_top)                             0.00       0.28 r
+  u_rx/u2/data_in[5] (paritycheck)                        0.00       0.28 r
+  u_rx/u2/U12/ZN (XNOR2_X1)                               0.06       0.34 r
+  u_rx/u2/U9/ZN (XNOR2_X1)                                0.06       0.40 r
+  u_rx/u2/U20/Z (XOR2_X1)                                 0.07       0.47 r
+  u_rx/u2/U19/ZN (XNOR2_X1)                               0.06       0.53 r
+  u_rx/u2/U1/ZN (AND4_X1)                                 0.06       0.59 r
+  u_rx/u2/parityiscorrect (paritycheck)                   0.00       0.59 r
+  u_rx/U1/Z (CLKBUF_X1)                                   0.05       0.64 r
+  u_rx/u1/parityiscorrect (rx_fsm)                        0.00       0.64 r
+  u_rx/u1/U22/ZN (NAND2_X2)                               0.06       0.70 f
+  u_rx/u1/U12/ZN (NOR2_X1)                                0.04       0.74 r
+  u_rx/u1/rx_data[4] (rx_fsm)                             0.00       0.74 r
+  u_rx/rx_data[4] (rx_top)                                0.00       0.74 r
+  Rx_data[4] (out)                                        0.00       0.74 r
+  data arrival time                                                  0.74
+
+  clock clk (rise edge)                                   1.40       1.40
+  clock network delay (ideal)                             0.00       1.40
+  clock uncertainty                                      -0.35       1.05
+  output external delay                                  -0.28       0.77
+  data required time                                                 0.77
+  --------------------------------------------------------------------------
+  data required time                                                 0.77
+  data arrival time                                                 -0.74
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+  Startpoint: Rx_link_in[5]
+              (input port clocked by clk)
+  Endpoint: Rx_data[5] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  transceiver_top    5K_hvratio_1_1        NangateOpenCellLibrary_ss0p95vn40c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.28       0.28 r
+  Rx_link_in[5] (in)                                      0.00       0.28 r
+  u_rx/rx_link_in[5] (rx_top)                             0.00       0.28 r
+  u_rx/u2/data_in[5] (paritycheck)                        0.00       0.28 r
+  u_rx/u2/U12/ZN (XNOR2_X1)                               0.06       0.34 r
+  u_rx/u2/U9/ZN (XNOR2_X1)                                0.06       0.40 r
+  u_rx/u2/U20/Z (XOR2_X1)                                 0.07       0.47 r
+  u_rx/u2/U19/ZN (XNOR2_X1)                               0.06       0.53 r
+  u_rx/u2/U1/ZN (AND4_X1)                                 0.06       0.59 r
+  u_rx/u2/parityiscorrect (paritycheck)                   0.00       0.59 r
+  u_rx/U1/Z (CLKBUF_X1)                                   0.05       0.64 r
+  u_rx/u1/parityiscorrect (rx_fsm)                        0.00       0.64 r
+  u_rx/u1/U22/ZN (NAND2_X2)                               0.06       0.70 f
+  u_rx/u1/U14/ZN (NOR2_X1)                                0.04       0.74 r
+  u_rx/u1/rx_data[5] (rx_fsm)                             0.00       0.74 r
+  u_rx/rx_data[5] (rx_top)                                0.00       0.74 r
+  Rx_data[5] (out)                                        0.00       0.74 r
+  data arrival time                                                  0.74
+
+  clock clk (rise edge)                                   1.40       1.40
+  clock network delay (ideal)                             0.00       1.40
+  clock uncertainty                                      -0.35       1.05
+  output external delay                                  -0.28       0.77
+  data required time                                                 0.77
+  --------------------------------------------------------------------------
+  data required time                                                 0.77
+  data arrival time                                                 -0.74
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+  Startpoint: Rx_link_in[5]
+              (input port clocked by clk)
+  Endpoint: Rx_data[6] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  transceiver_top    5K_hvratio_1_1        NangateOpenCellLibrary_ss0p95vn40c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.28       0.28 r
+  Rx_link_in[5] (in)                                      0.00       0.28 r
+  u_rx/rx_link_in[5] (rx_top)                             0.00       0.28 r
+  u_rx/u2/data_in[5] (paritycheck)                        0.00       0.28 r
+  u_rx/u2/U12/ZN (XNOR2_X1)                               0.06       0.34 r
+  u_rx/u2/U9/ZN (XNOR2_X1)                                0.06       0.40 r
+  u_rx/u2/U20/Z (XOR2_X1)                                 0.07       0.47 r
+  u_rx/u2/U19/ZN (XNOR2_X1)                               0.06       0.53 r
+  u_rx/u2/U1/ZN (AND4_X1)                                 0.06       0.59 r
+  u_rx/u2/parityiscorrect (paritycheck)                   0.00       0.59 r
+  u_rx/U1/Z (CLKBUF_X1)                                   0.05       0.64 r
+  u_rx/u1/parityiscorrect (rx_fsm)                        0.00       0.64 r
+  u_rx/u1/U22/ZN (NAND2_X2)                               0.06       0.70 f
+  u_rx/u1/U16/ZN (NOR2_X1)                                0.04       0.74 r
+  u_rx/u1/rx_data[6] (rx_fsm)                             0.00       0.74 r
+  u_rx/rx_data[6] (rx_top)                                0.00       0.74 r
+  Rx_data[6] (out)                                        0.00       0.74 r
+  data arrival time                                                  0.74
+
+  clock clk (rise edge)                                   1.40       1.40
+  clock network delay (ideal)                             0.00       1.40
+  clock uncertainty                                      -0.35       1.05
+  output external delay                                  -0.28       0.77
+  data required time                                                 0.77
+  --------------------------------------------------------------------------
+  data required time                                                 0.77
+  data arrival time                                                 -0.74
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+  Startpoint: Rx_link_in[5]
+              (input port clocked by clk)
+  Endpoint: Rx_data[7] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  transceiver_top    5K_hvratio_1_1        NangateOpenCellLibrary_ss0p95vn40c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.28       0.28 r
+  Rx_link_in[5] (in)                                      0.00       0.28 r
+  u_rx/rx_link_in[5] (rx_top)                             0.00       0.28 r
+  u_rx/u2/data_in[5] (paritycheck)                        0.00       0.28 r
+  u_rx/u2/U12/ZN (XNOR2_X1)                               0.06       0.34 r
+  u_rx/u2/U9/ZN (XNOR2_X1)                                0.06       0.40 r
+  u_rx/u2/U20/Z (XOR2_X1)                                 0.07       0.47 r
+  u_rx/u2/U19/ZN (XNOR2_X1)                               0.06       0.53 r
+  u_rx/u2/U1/ZN (AND4_X1)                                 0.06       0.59 r
+  u_rx/u2/parityiscorrect (paritycheck)                   0.00       0.59 r
+  u_rx/U1/Z (CLKBUF_X1)                                   0.05       0.64 r
+  u_rx/u1/parityiscorrect (rx_fsm)                        0.00       0.64 r
+  u_rx/u1/U22/ZN (NAND2_X2)                               0.06       0.70 f
+  u_rx/u1/U18/ZN (NOR2_X1)                                0.04       0.74 r
+  u_rx/u1/rx_data[7] (rx_fsm)                             0.00       0.74 r
+  u_rx/rx_data[7] (rx_top)                                0.00       0.74 r
+  Rx_data[7] (out)                                        0.00       0.74 r
+  data arrival time                                                  0.74
+
+  clock clk (rise edge)                                   1.40       1.40
+  clock network delay (ideal)                             0.00       1.40
+  clock uncertainty                                      -0.35       1.05
+  output external delay                                  -0.28       0.77
+  data required time                                                 0.77
+  --------------------------------------------------------------------------
+  data required time                                                 0.77
+  data arrival time                                                 -0.74
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+1

@@ -1,0 +1,69 @@
+Warning: Design 'transceiver_top' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
+ 
+****************************************
+Report : qor
+Design : transceiver_top
+Version: G-2012.06-SP2
+Date   : Thu Dec 13 09:31:32 2018
+****************************************
+
+
+  Timing Path Group 'clk'
+  -----------------------------------
+  Levels of Logic:               9.00
+  Critical Path Length:          0.49
+  Critical Path Slack:           0.00
+  Critical Path Clk Period:      1.40
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+
+  Cell Count
+  -----------------------------------
+  Hierarchical Cell Count:          6
+  Hierarchical Port Count:        196
+  Leaf Cell Count:                140
+  Buf/Inv Cell Count:              41
+  CT Buf/Inv Cell Count:            0
+  Combinational Cell Count:       126
+  Sequential Cell Count:           14
+  Macro Count:                      0
+  -----------------------------------
+
+
+  Area
+  -----------------------------------
+  Combinational Area:      130.074000
+  Noncombinational Area:    74.480002
+  Buf/Inv Area:             22.078000
+  Net Area:                  0.000000
+  -----------------------------------
+  Cell Area:               204.554003
+  Design Area:             204.554003
+
+
+  Design Rules
+  -----------------------------------
+  Total Number of Nets:           213
+  Nets With Violations:             0
+  Max Trans Violations:             0
+  Max Cap Violations:               0
+  -----------------------------------
+
+
+  Hostname: localhost.localdomain
+
+  Compile CPU Statistics
+  -----------------------------------------
+  Resource Sharing:                    0.00
+  Logic Optimization:                  0.12
+  Mapping Optimization:                0.13
+  -----------------------------------------
+  Overall Compile Time:                0.68
+  Overall Compile Wall Clock Time:     0.90
+
+1

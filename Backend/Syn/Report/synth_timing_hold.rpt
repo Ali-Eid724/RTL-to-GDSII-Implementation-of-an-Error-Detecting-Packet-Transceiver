@@ -1,0 +1,50 @@
+Warning: Design 'transceiver_top' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay min
+        -max_paths 1
+Design : transceiver_top
+Version: G-2012.06-SP2
+Date   : Thu Dec 13 09:31:32 2018
+****************************************
+
+Operating Conditions: worst_low   Library: NangateOpenCellLibrary_ss0p95vn40c
+Wire Load Model Mode: top
+
+  Startpoint: u_tx/fsm_unit/Pay_reg_reg_0_
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_tx/fsm_unit/Pay_reg_reg_0_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  transceiver_top    5K_hvratio_1_1        NangateOpenCellLibrary_ss0p95vn40c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_tx/fsm_unit/Pay_reg_reg_0_/CK (DFFR_X1)               0.00       0.00 r
+  u_tx/fsm_unit/Pay_reg_reg_0_/QN (DFFR_X1)               0.06       0.06 r
+  u_tx/fsm_unit/U8/ZN (OAI22_X1)                          0.02       0.09 f
+  u_tx/fsm_unit/Pay_reg_reg_0_/D (DFFR_X1)                0.01       0.09 f
+  data arrival time                                                  0.09
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.05       0.05
+  u_tx/fsm_unit/Pay_reg_reg_0_/CK (DFFR_X1)               0.00       0.05 r
+  library hold time                                       0.01       0.06
+  data required time                                                 0.06
+  --------------------------------------------------------------------------
+  data required time                                                 0.06
+  data arrival time                                                 -0.09
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.04
+
+
+1

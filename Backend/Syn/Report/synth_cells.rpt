@@ -1,0 +1,25 @@
+Warning: Design 'transceiver_top' has '2' unresolved references. For more detailed information, use the "link" command. (UID-341)
+ 
+****************************************
+Report : cell
+Design : transceiver_top
+Version: G-2012.06-SP2
+Date   : Thu Dec 13 09:31:32 2018
+****************************************
+
+Attributes:
+    b - black box (unknown)
+    h - hierarchical
+    n - noncombinational
+    p - parameterized
+    r - removable
+    u - contains unmapped logic
+
+Cell                      Reference       Library             Area  Attributes
+--------------------------------------------------------------------------------
+u_rx                      rx_top                          79.001999 h, n
+u_tx                      tx_top_7eb                      125.552004
+                                                                    b, h, n, p
+--------------------------------------------------------------------------------
+Total 2 cells                                             204.554003
+1
