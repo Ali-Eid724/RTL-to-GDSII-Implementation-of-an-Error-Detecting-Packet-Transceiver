@@ -1,0 +1,371 @@
+****************************************
+Report : timing
+	-path_type full
+	-delay_type max
+	-slack_lesser_than 10.00
+	-max_paths 10
+	-sort_by slack
+Design : transceiver_top
+Version: O-2018.06-SP1
+Date   : Fri Dec 18 08:31:37 2026
+****************************************
+
+
+  Startpoint: Rx_link_in[5]
+               (input port clocked by clk)
+  Endpoint: Rx_error (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.20       0.20 f
+  Rx_link_in[5] (in)                       0.00       0.20 f
+  u_rx/u2/U4/ZN (XNOR2_X1)                 0.05       0.25 f
+  u_rx/u2/U6/ZN (XNOR2_X1)                 0.05       0.30 f
+  u_rx/u2/U8/Z (XOR2_X1)                   0.05       0.35 f
+  u_rx/u2/U7/Z (XOR2_X1)                   0.05       0.40 f
+  u_rx/u2/U1/ZN (NOR4_X1)                  0.07       0.47 r
+  u_rx/y3/U5/ZN (NAND3_X1)                 0.03       0.50 f
+  u_rx/y3/U1/ZN (NOR4_X1)                  0.06       0.56 r
+  u_rx/u1/U36/ZN (INV_X1)                  0.02       0.58 f
+  u_rx/u1/U34/ZN (NAND3_X1)                0.02       0.61 r
+  u_rx/u1/U33/ZN (OAI21_X1)                0.02       0.63 f
+  Rx_error (out)                           0.00       0.63 f
+  data arrival time                                   0.63
+
+  clock clk (rise edge)                    1.40       1.40
+  clock network delay (ideal)              0.00       1.40
+  clock reconvergence pessimism            0.00       1.40
+  clock uncertainty                       -0.05       1.35
+  output external delay                   -0.20       1.15
+  data required time                                  1.15
+  ---------------------------------------------------------------
+  data required time                                  1.15
+  data arrival time                                  -0.63
+  ---------------------------------------------------------------
+  slack (MET)                                         0.52
+
+
+  Startpoint: Rx_link_in[5]
+               (input port clocked by clk)
+  Endpoint: Rx_valid (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.20       0.20 f
+  Rx_link_in[5] (in)                       0.00       0.20 f
+  u_rx/u2/U4/ZN (XNOR2_X1)                 0.05       0.25 f
+  u_rx/u2/U6/ZN (XNOR2_X1)                 0.05       0.30 f
+  u_rx/u2/U8/Z (XOR2_X1)                   0.05       0.35 f
+  u_rx/u2/U7/Z (XOR2_X1)                   0.05       0.40 f
+  u_rx/u2/U1/ZN (NOR4_X1)                  0.07       0.47 r
+  u_rx/y3/U5/ZN (NAND3_X1)                 0.03       0.50 f
+  u_rx/y3/U1/ZN (NOR4_X1)                  0.06       0.56 r
+  u_rx/u1/U10/ZN (NAND2_X1)                0.03       0.59 f
+  u_rx/u1/U3/ZN (NAND2_X1)                 0.02       0.62 r
+  Rx_valid (out)                           0.00       0.62 r
+  data arrival time                                   0.62
+
+  clock clk (rise edge)                    1.40       1.40
+  clock network delay (ideal)              0.00       1.40
+  clock reconvergence pessimism            0.00       1.40
+  clock uncertainty                       -0.05       1.35
+  output external delay                   -0.20       1.15
+  data required time                                  1.15
+  ---------------------------------------------------------------
+  data required time                                  1.15
+  data arrival time                                  -0.62
+  ---------------------------------------------------------------
+  slack (MET)                                         0.53
+
+
+  Startpoint: Rx_link_in[5]
+               (input port clocked by clk)
+  Endpoint: Rx_data[10]
+               (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.20       0.20 f
+  Rx_link_in[5] (in)                       0.00       0.20 f
+  u_rx/u2/U4/ZN (XNOR2_X1)                 0.05       0.25 f
+  u_rx/u2/U6/ZN (XNOR2_X1)                 0.05       0.30 f
+  u_rx/u2/U8/Z (XOR2_X1)                   0.05       0.35 f
+  u_rx/u2/U7/Z (XOR2_X1)                   0.05       0.40 f
+  u_rx/u2/U1/ZN (NOR4_X1)                  0.07       0.47 r
+  u_rx/u1/U5/ZN (NAND2_X1)                 0.07       0.54 f
+  u_rx/u1/U31/ZN (NOR2_X1)                 0.04       0.57 r
+  Rx_data[10] (out)                        0.00       0.58 r
+  data arrival time                                   0.58
+
+  clock clk (rise edge)                    1.40       1.40
+  clock network delay (ideal)              0.00       1.40
+  clock reconvergence pessimism            0.00       1.40
+  clock uncertainty                       -0.05       1.35
+  output external delay                   -0.20       1.15
+  data required time                                  1.15
+  ---------------------------------------------------------------
+  data required time                                  1.15
+  data arrival time                                  -0.58
+  ---------------------------------------------------------------
+  slack (MET)                                         0.57
+
+
+  Startpoint: Rx_link_in[5]
+               (input port clocked by clk)
+  Endpoint: Rx_data[9] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.20       0.20 f
+  Rx_link_in[5] (in)                       0.00       0.20 f
+  u_rx/u2/U4/ZN (XNOR2_X1)                 0.05       0.25 f
+  u_rx/u2/U6/ZN (XNOR2_X1)                 0.05       0.30 f
+  u_rx/u2/U8/Z (XOR2_X1)                   0.05       0.35 f
+  u_rx/u2/U7/Z (XOR2_X1)                   0.05       0.40 f
+  u_rx/u2/U1/ZN (NOR4_X1)                  0.07       0.47 r
+  u_rx/u1/U5/ZN (NAND2_X1)                 0.07       0.54 f
+  u_rx/u1/U29/ZN (NOR2_X1)                 0.04       0.57 r
+  Rx_data[9] (out)                         0.00       0.58 r
+  data arrival time                                   0.58
+
+  clock clk (rise edge)                    1.40       1.40
+  clock network delay (ideal)              0.00       1.40
+  clock reconvergence pessimism            0.00       1.40
+  clock uncertainty                       -0.05       1.35
+  output external delay                   -0.20       1.15
+  data required time                                  1.15
+  ---------------------------------------------------------------
+  data required time                                  1.15
+  data arrival time                                  -0.58
+  ---------------------------------------------------------------
+  slack (MET)                                         0.57
+
+
+  Startpoint: Rx_link_in[5]
+               (input port clocked by clk)
+  Endpoint: Rx_data[8] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.20       0.20 f
+  Rx_link_in[5] (in)                       0.00       0.20 f
+  u_rx/u2/U4/ZN (XNOR2_X1)                 0.05       0.25 f
+  u_rx/u2/U6/ZN (XNOR2_X1)                 0.05       0.30 f
+  u_rx/u2/U8/Z (XOR2_X1)                   0.05       0.35 f
+  u_rx/u2/U7/Z (XOR2_X1)                   0.05       0.40 f
+  u_rx/u2/U1/ZN (NOR4_X1)                  0.07       0.47 r
+  u_rx/u1/U5/ZN (NAND2_X1)                 0.07       0.54 f
+  u_rx/u1/U27/ZN (NOR2_X1)                 0.04       0.57 r
+  Rx_data[8] (out)                         0.00       0.58 r
+  data arrival time                                   0.58
+
+  clock clk (rise edge)                    1.40       1.40
+  clock network delay (ideal)              0.00       1.40
+  clock reconvergence pessimism            0.00       1.40
+  clock uncertainty                       -0.05       1.35
+  output external delay                   -0.20       1.15
+  data required time                                  1.15
+  ---------------------------------------------------------------
+  data required time                                  1.15
+  data arrival time                                  -0.58
+  ---------------------------------------------------------------
+  slack (MET)                                         0.57
+
+
+  Startpoint: Rx_link_in[5]
+               (input port clocked by clk)
+  Endpoint: Rx_data[7] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.20       0.20 f
+  Rx_link_in[5] (in)                       0.00       0.20 f
+  u_rx/u2/U4/ZN (XNOR2_X1)                 0.05       0.25 f
+  u_rx/u2/U6/ZN (XNOR2_X1)                 0.05       0.30 f
+  u_rx/u2/U8/Z (XOR2_X1)                   0.05       0.35 f
+  u_rx/u2/U7/Z (XOR2_X1)                   0.05       0.40 f
+  u_rx/u2/U1/ZN (NOR4_X1)                  0.07       0.47 r
+  u_rx/u1/U5/ZN (NAND2_X1)                 0.07       0.54 f
+  u_rx/u1/U25/ZN (NOR2_X1)                 0.04       0.57 r
+  Rx_data[7] (out)                         0.00       0.58 r
+  data arrival time                                   0.58
+
+  clock clk (rise edge)                    1.40       1.40
+  clock network delay (ideal)              0.00       1.40
+  clock reconvergence pessimism            0.00       1.40
+  clock uncertainty                       -0.05       1.35
+  output external delay                   -0.20       1.15
+  data required time                                  1.15
+  ---------------------------------------------------------------
+  data required time                                  1.15
+  data arrival time                                  -0.58
+  ---------------------------------------------------------------
+  slack (MET)                                         0.57
+
+
+  Startpoint: Rx_link_in[5]
+               (input port clocked by clk)
+  Endpoint: Rx_data[6] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.20       0.20 f
+  Rx_link_in[5] (in)                       0.00       0.20 f
+  u_rx/u2/U4/ZN (XNOR2_X1)                 0.05       0.25 f
+  u_rx/u2/U6/ZN (XNOR2_X1)                 0.05       0.30 f
+  u_rx/u2/U8/Z (XOR2_X1)                   0.05       0.35 f
+  u_rx/u2/U7/Z (XOR2_X1)                   0.05       0.40 f
+  u_rx/u2/U1/ZN (NOR4_X1)                  0.07       0.47 r
+  u_rx/u1/U5/ZN (NAND2_X1)                 0.07       0.54 f
+  u_rx/u1/U23/ZN (NOR2_X1)                 0.04       0.57 r
+  Rx_data[6] (out)                         0.00       0.58 r
+  data arrival time                                   0.58
+
+  clock clk (rise edge)                    1.40       1.40
+  clock network delay (ideal)              0.00       1.40
+  clock reconvergence pessimism            0.00       1.40
+  clock uncertainty                       -0.05       1.35
+  output external delay                   -0.20       1.15
+  data required time                                  1.15
+  ---------------------------------------------------------------
+  data required time                                  1.15
+  data arrival time                                  -0.58
+  ---------------------------------------------------------------
+  slack (MET)                                         0.57
+
+
+  Startpoint: Rx_link_in[5]
+               (input port clocked by clk)
+  Endpoint: Rx_data[5] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.20       0.20 f
+  Rx_link_in[5] (in)                       0.00       0.20 f
+  u_rx/u2/U4/ZN (XNOR2_X1)                 0.05       0.25 f
+  u_rx/u2/U6/ZN (XNOR2_X1)                 0.05       0.30 f
+  u_rx/u2/U8/Z (XOR2_X1)                   0.05       0.35 f
+  u_rx/u2/U7/Z (XOR2_X1)                   0.05       0.40 f
+  u_rx/u2/U1/ZN (NOR4_X1)                  0.07       0.47 r
+  u_rx/u1/U5/ZN (NAND2_X1)                 0.07       0.54 f
+  u_rx/u1/U21/ZN (NOR2_X1)                 0.04       0.57 r
+  Rx_data[5] (out)                         0.00       0.58 r
+  data arrival time                                   0.58
+
+  clock clk (rise edge)                    1.40       1.40
+  clock network delay (ideal)              0.00       1.40
+  clock reconvergence pessimism            0.00       1.40
+  clock uncertainty                       -0.05       1.35
+  output external delay                   -0.20       1.15
+  data required time                                  1.15
+  ---------------------------------------------------------------
+  data required time                                  1.15
+  data arrival time                                  -0.58
+  ---------------------------------------------------------------
+  slack (MET)                                         0.57
+
+
+  Startpoint: Rx_link_in[5]
+               (input port clocked by clk)
+  Endpoint: Rx_data[4] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.20       0.20 f
+  Rx_link_in[5] (in)                       0.00       0.20 f
+  u_rx/u2/U4/ZN (XNOR2_X1)                 0.05       0.25 f
+  u_rx/u2/U6/ZN (XNOR2_X1)                 0.05       0.30 f
+  u_rx/u2/U8/Z (XOR2_X1)                   0.05       0.35 f
+  u_rx/u2/U7/Z (XOR2_X1)                   0.05       0.40 f
+  u_rx/u2/U1/ZN (NOR4_X1)                  0.07       0.47 r
+  u_rx/u1/U5/ZN (NAND2_X1)                 0.07       0.54 f
+  u_rx/u1/U19/ZN (NOR2_X1)                 0.04       0.57 r
+  Rx_data[4] (out)                         0.00       0.58 r
+  data arrival time                                   0.58
+
+  clock clk (rise edge)                    1.40       1.40
+  clock network delay (ideal)              0.00       1.40
+  clock reconvergence pessimism            0.00       1.40
+  clock uncertainty                       -0.05       1.35
+  output external delay                   -0.20       1.15
+  data required time                                  1.15
+  ---------------------------------------------------------------
+  data required time                                  1.15
+  data arrival time                                  -0.58
+  ---------------------------------------------------------------
+  slack (MET)                                         0.57
+
+
+  Startpoint: Rx_link_in[5]
+               (input port clocked by clk)
+  Endpoint: Rx_data[3] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.20       0.20 f
+  Rx_link_in[5] (in)                       0.00       0.20 f
+  u_rx/u2/U4/ZN (XNOR2_X1)                 0.05       0.25 f
+  u_rx/u2/U6/ZN (XNOR2_X1)                 0.05       0.30 f
+  u_rx/u2/U8/Z (XOR2_X1)                   0.05       0.35 f
+  u_rx/u2/U7/Z (XOR2_X1)                   0.05       0.40 f
+  u_rx/u2/U1/ZN (NOR4_X1)                  0.07       0.47 r
+  u_rx/u1/U5/ZN (NAND2_X1)                 0.07       0.54 f
+  u_rx/u1/U17/ZN (NOR2_X1)                 0.04       0.57 r
+  Rx_data[3] (out)                         0.00       0.58 r
+  data arrival time                                   0.58
+
+  clock clk (rise edge)                    1.40       1.40
+  clock network delay (ideal)              0.00       1.40
+  clock reconvergence pessimism            0.00       1.40
+  clock uncertainty                       -0.05       1.35
+  output external delay                   -0.20       1.15
+  data required time                                  1.15
+  ---------------------------------------------------------------
+  data required time                                  1.15
+  data arrival time                                  -0.58
+  ---------------------------------------------------------------
+  slack (MET)                                         0.57
+
+Warning: report_timing has satisfied the max_paths criteria. There are 47 further endpoints which have paths of interest with slack less than    10.00 that were not considered when generating this report. (UITE-502)
+
+1

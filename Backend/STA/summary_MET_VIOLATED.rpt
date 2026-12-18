@@ -1,0 +1,5 @@
+Corner   | OpCond    | Setup Slack | Hold Slack
+------------------------------------------------
+slow     | worst_low | 0.36 (MET)  | 0.03 (MET)
+typical  | typical   | 0.28 (MET)  | 0.05 (MET)
+fast     | fast      | 0.52 (MET)  | 0.02 (MET)
