@@ -1,0 +1,177 @@
+Error: Library Compiler executable path is not set. (PT-063)
+
+                                 PrimeTime (R)
+
+               Version O-2018.06-SP1 for linux64 - Jul 19, 2018 
+
+                    Copyright (c) 1988 - 2018 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+            or distribution of this software is strictly prohibited.
+set design       "transceiver_top"
+transceiver_top
+set base_dir     "/home/ICer/Shared_Folder/Asic_Proooject/Synthesis_v2"
+/home/ICer/Shared_Folder/Asic_Proooject/Synthesis_v2
+set netlist_file "${base_dir}/output/transceiver_top_S.v"
+/home/ICer/Shared_Folder/Asic_Proooject/Synthesis_v2/output/transceiver_top_S.v
+set cons_file    "${base_dir}/output/transceiver_top.sdc"
+/home/ICer/Shared_Folder/Asic_Proooject/Synthesis_v2/output/transceiver_top.sdc
+set clean_sdc    "${base_dir}/pt_sta/clean_top.sdc"
+/home/ICer/Shared_Folder/Asic_Proooject/Synthesis_v2/pt_sta/clean_top.sdc
+set rpt_dir      "${base_dir}/pt_sta/reports"
+/home/ICer/Shared_Folder/Asic_Proooject/Synthesis_v2/pt_sta/reports
+set lib_dir      "/home/ICer/Shared_Folder/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM"
+/home/ICer/Shared_Folder/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM
+file delete -force $rpt_dir
+file mkdir $rpt_dir
+
+if {[file exists $cons_file]} {
+    set in_f  [open $cons_file r]
+    set out_f [open $clean_sdc w]
+    set skip_cont 0
+    while {[gets $in_f line] >= 0} {
+        set ends_cont [regexp {\\\s*$} $line]
+        if {$skip_cont} {
+            set skip_cont $ends_cont
+            continue
+        }
+        if {[regexp {^\s*(set_operating_conditions|set_min_library|set_wire_load_mode|set_wire_load_model)\b} $line]} {
+            set skip_cont $ends_cont
+            continue
+        }
+        puts $out_f $line
+    }
+    close $in_f
+    close $out_f
+}
+set corners {
+    slow     NangateOpenCellLibrary_ss0p95vn40c.db  NangateOpenCellLibrary_ss0p95vn40c  worst_low
+    typical  NangateOpenCellLibrary_tt1p1v25c.db    NangateOpenCellLibrary_tt1p1v25c    typical
+    fast     NangateOpenCellLibrary_ff1p25v0c.db    NangateOpenCellLibrary_ff1p25v0c    fast
+}
+
+    slow     NangateOpenCellLibrary_ss0p95vn40c.db  NangateOpenCellLibrary_ss0p95vn40c  worst_low
+    typical  NangateOpenCellLibrary_tt1p1v25c.db    NangateOpenCellLibrary_tt1p1v25c    typical
+    fast     NangateOpenCellLibrary_ff1p25v0c.db    NangateOpenCellLibrary_ff1p25v0c    fast
+
+set summary [open "${rpt_dir}/summary_MET_VIOLATED.rpt" w]
+file28
+puts $summary "Corner   | OpCond    | Setup Slack | Hold Slack"
+puts $summary "------------------------------------------------"
+foreach {tag db_file lib_name op_cond} $corners {
+    remove_design -all
+
+    set search_path    [list "." $lib_dir]
+    set target_library [list $db_file]
+    set link_library   [list "*" $db_file]
+
+    read_verilog $netlist_file
+    current_design $design
+    link_design
+
+    set_operating_conditions -library $lib_name $op_cond
+    if {[file exists $clean_sdc]} {
+        source $clean_sdc
+    }
+
+    set setup_rpt "${rpt_dir}/${tag}_setup.rpt"
+    set hold_rpt  "${rpt_dir}/${tag}_hold.rpt"
+
+    check_timing -verbose > "${rpt_dir}/${tag}_check_timing.rpt"
+    report_timing -delay_type max -max_paths 10 -slack_lesser_than 10 > $setup_rpt
+    report_timing -delay_type min -max_paths 10 -slack_lesser_than 10 > $hold_rpt
+
+    set f [open $setup_rpt r]; set s_txt [read $f]; close $f
+    set f [open $hold_rpt  r]; set h_txt [read $f]; close $f
+
+    set s_out "N/A"
+    set h_out "N/A"
+    regexp {slack \((MET|VIOLATED)\)\s+([-0-9.]+)} $s_txt -> s_st s_val
+    regexp {slack \((MET|VIOLATED)\)\s+([-0-9.]+)} $h_txt -> h_st h_val
+    if {[info exists s_st]} { set s_out "${s_val} (${s_st})" }
+    if {[info exists h_st]} { set h_out "${h_val} (${h_st})" }
+
+    puts $summary [format "%-8s | %-9s | %-11s | %s" $tag $op_cond $s_out $h_out]
+    unset -nocomplain s_st s_val h_st h_val
+}
+Error: Nothing matched for designs: there are none loaded (SEL-005)
+Information: current_design won't return any data before link (DES-071)
+Loading verilog file '/home/ICer/Shared_Folder/Asic_Proooject/Synthesis_v2/output/transceiver_top_S.v'
+Loading db file '/home/ICer/Shared_Folder/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ss0p95vn40c.db'
+Linking design transceiver_top...
+Information: Removing 8 unneeded designs..... (LNK-034)
+Information: 117 (87.31%) library cells are unused in library NangateOpenCellLibrary_ss0p95vn40c..... (LNK-045)
+Information: total 117 library cells are unused (LNK-046)
+Design 'transceiver_top' was successfully linked.
+Information: There are 240 leaf cells, ports, hiers and 485 nets in the design (LNK-047)
+Information: Setting sdc_version outside of an SDC file has no effect (SDC-1)
+Warning: Nothing implicitly matched 'NangateOpenCellLibrary_ff1p25v0c' (SEL-003)
+Error: Nothing matched for min_lib (SEL-005)
+1
+Removing design 'transceiver_top'...
+Information: current_design won't return any data before link (DES-071)
+Loading verilog file '/home/ICer/Shared_Folder/Asic_Proooject/Synthesis_v2/output/transceiver_top_S.v'
+Loading db file '/home/ICer/Shared_Folder/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_tt1p1v25c.db'
+Linking design transceiver_top...
+Information: Removing 8 unneeded designs..... (LNK-034)
+Information: 134 (100.00%) library cells are unused in library NangateOpenCellLibrary_ss0p95vn40c..... (LNK-045)
+Information: 117 (87.31%) library cells are unused in library NangateOpenCellLibrary_tt1p1v25c..... (LNK-045)
+Information: total 251 library cells are unused (LNK-046)
+Design 'transceiver_top' was successfully linked.
+Information: There are 240 leaf cells, ports, hiers and 485 nets in the design (LNK-047)
+Information: Setting sdc_version outside of an SDC file has no effect (SDC-1)
+Warning: Nothing implicitly matched 'NangateOpenCellLibrary_ff1p25v0c' (SEL-003)
+Error: Nothing matched for min_lib (SEL-005)
+1
+Removing design 'transceiver_top'...
+Information: current_design won't return any data before link (DES-071)
+Loading verilog file '/home/ICer/Shared_Folder/Asic_Proooject/Synthesis_v2/output/transceiver_top_S.v'
+Loading db file '/home/ICer/Shared_Folder/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ff1p25v0c.db'
+Linking design transceiver_top...
+Information: Removing 8 unneeded designs..... (LNK-034)
+Information: 134 (100.00%) library cells are unused in library NangateOpenCellLibrary_ss0p95vn40c..... (LNK-045)
+Information: 134 (100.00%) library cells are unused in library NangateOpenCellLibrary_tt1p1v25c..... (LNK-045)
+Information: 117 (87.31%) library cells are unused in library NangateOpenCellLibrary_ff1p25v0c..... (LNK-045)
+Information: total 385 library cells are unused (LNK-046)
+Design 'transceiver_top' was successfully linked.
+Information: There are 240 leaf cells, ports, hiers and 485 nets in the design (LNK-047)
+Information: Setting sdc_version outside of an SDC file has no effect (SDC-1)
+1
+close $summary
+exit
+Information: Defining new variable 'f'. (CMD-041)
+Information: Defining new variable 'lib_name'. (CMD-041)
+Information: Defining new variable 'tag'. (CMD-041)
+Information: Defining new variable 'netlist_file'. (CMD-041)
+Information: Defining new variable 'corners'. (CMD-041)
+Information: Defining new variable 'line'. (CMD-041)
+Information: Defining new variable 'h_txt'. (CMD-041)
+Information: Defining new variable 'db_file'. (CMD-041)
+Information: Defining new variable 's_out'. (CMD-041)
+Information: Defining new variable 'in_f'. (CMD-041)
+Information: Defining new variable 'skip_cont'. (CMD-041)
+Information: Defining new variable 'cons_file'. (CMD-041)
+Information: Defining new variable '->'. (CMD-041)
+Information: Defining new variable 'out_f'. (CMD-041)
+Information: Defining new variable 'rpt_dir'. (CMD-041)
+Information: Defining new variable 'ends_cont'. (CMD-041)
+Information: Defining new variable 'setup_rpt'. (CMD-041)
+Information: Defining new variable 'lib_dir'. (CMD-041)
+Information: Defining new variable 's_txt'. (CMD-041)
+Information: Defining new variable 'design'. (CMD-041)
+Information: Defining new variable 'clean_sdc'. (CMD-041)
+Information: Defining new variable 'base_dir'. (CMD-041)
+Information: Defining new variable 'op_cond'. (CMD-041)
+Information: Defining new variable 'summary'. (CMD-041)
+Information: Defining new variable 'h_out'. (CMD-041)
+Information: Defining new variable 'hold_rpt'. (CMD-041)
+
+Timing updates: 3 (3 implicit, 0 explicit) (0 incremental, 3 full, 0 logical)
+Noise updates: 0 (0 implicit, 0 explicit) (0 incremental, 0 full)
+Maximum memory usage for this session: 890.15 MB
+CPU usage for this session: 2 seconds 
+Elapsed time for this session: 3 seconds
+Diagnostics summary: 4 errors, 11 warnings, 47 informationals
+
+Thank you for using pt_shell!
