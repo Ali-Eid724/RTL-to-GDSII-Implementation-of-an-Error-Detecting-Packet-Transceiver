@@ -1,0 +1,125 @@
+# vsim -do {log -r /*; run -all; quit -f} -l gls_max.log -c -voptargs=+acc -sdfmax /tb_transceiver_top/dut=../syn/output/transceiver_top.sdf -wlf gls_max.wlf work.tb_transceiver_top 
+# //  ModelSim SE-64 6.5f Jun 16 2010 Linux 2.6.32-431.29.2.el6.x86_64
+# //
+# //  Copyright 1991-2010 Mentor Graphics Corporation
+# //              All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND 
+# //  PROPRIETARY INFORMATION WHICH IS THE PROPERTY
+# //  OF MENTOR GRAPHICS CORPORATION OR ITS LICENSORS
+# //  AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading work.tb_transceiver_top(fast)
+# Loading work.transceiver_top(fast)
+# ** Warning: (vsim-3009) [TSCALE] - Module 'transceiver_top' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_transceiver_top/dut
+# Loading work.tx_top_7eb(fast)
+# ** Warning: (vsim-3009) [TSCALE] - Module 'tx_top_7eb' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_transceiver_top/dut/u_tx
+# Loading work.hamm_encode_11_0(fast)
+# ** Warning: (vsim-3009) [TSCALE] - Module 'hamm_encode_11_0' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_transceiver_top/dut/u_tx/hamm_unit_Hdr
+# Loading work.XOR2_X1(fast)
+# ** Warning: (vsim-3009) [TSCALE] - Module 'XOR2_X1' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_transceiver_top/dut/u_tx/hamm_unit_Hdr/U3
+# Loading work.XNOR2_X1(fast)
+# ** Warning: (vsim-3009) [TSCALE] - Module 'XNOR2_X1' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_transceiver_top/dut/u_tx/hamm_unit_Hdr/U1
+# Loading work.hamm_encode_11_1(fast)
+# ** Warning: (vsim-3009) [TSCALE] - Module 'hamm_encode_11_1' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_transceiver_top/dut/u_tx/hamm_unit_Pay
+# Loading work.TX_Fsm_7eb(fast)
+# ** Warning: (vsim-3009) [TSCALE] - Module 'TX_Fsm_7eb' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_transceiver_top/dut/u_tx/fsm_unit
+# Loading work.DFFR_X1(fast)
+# ** Warning: (vsim-3009) [TSCALE] - Module 'DFFR_X1' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_transceiver_top/dut/u_tx/fsm_unit/P_State_reg_1_
+# Loading work.OR2_X1(fast)
+# ** Warning: (vsim-3009) [TSCALE] - Module 'OR2_X1' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_transceiver_top/dut/u_tx/fsm_unit/U3
+# Loading work.OAI22_X1(fast)
+# ** Warning: (vsim-3009) [TSCALE] - Module 'OAI22_X1' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_transceiver_top/dut/u_tx/fsm_unit/U4
+# Loading work.INV_X1(fast)
+# ** Warning: (vsim-3009) [TSCALE] - Module 'INV_X1' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_transceiver_top/dut/u_tx/fsm_unit/U5
+# Loading work.OAI211_X1(fast)
+# ** Warning: (vsim-3009) [TSCALE] - Module 'OAI211_X1' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_transceiver_top/dut/u_tx/fsm_unit/U29
+# Loading work.AOI22_X1(fast)
+# ** Warning: (vsim-3009) [TSCALE] - Module 'AOI22_X1' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_transceiver_top/dut/u_tx/fsm_unit/U31
+# Loading work.NAND2_X1(fast)
+# ** Warning: (vsim-3009) [TSCALE] - Module 'NAND2_X1' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_transceiver_top/dut/u_tx/fsm_unit/U62
+# Loading work.NAND3_X1(fast)
+# ** Warning: (vsim-3009) [TSCALE] - Module 'NAND3_X1' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_transceiver_top/dut/u_tx/fsm_unit/U60
+# Loading work.NOR2_X2(fast)
+# ** Warning: (vsim-3009) [TSCALE] - Module 'NOR2_X2' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_transceiver_top/dut/u_tx/fsm_unit/U61
+# Loading work.rx_top(fast)
+# ** Warning: (vsim-3009) [TSCALE] - Module 'rx_top' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_transceiver_top/dut/u_rx
+# Loading work.rx_fsm(fast)
+# ** Warning: (vsim-3009) [TSCALE] - Module 'rx_fsm' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_transceiver_top/dut/u_rx/u1
+# Loading work.NAND2_X2(fast)
+# ** Warning: (vsim-3009) [TSCALE] - Module 'NAND2_X2' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_transceiver_top/dut/u_rx/u1/U22
+# Loading work.NOR4_X1(fast)
+# ** Warning: (vsim-3009) [TSCALE] - Module 'NOR4_X1' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_transceiver_top/dut/u_rx/u1/U4
+# Loading work.NOR3_X1(fast)
+# ** Warning: (vsim-3009) [TSCALE] - Module 'NOR3_X1' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_transceiver_top/dut/u_rx/u1/U6
+# Loading work.OR3_X1(fast)
+# ** Warning: (vsim-3009) [TSCALE] - Module 'OR3_X1' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_transceiver_top/dut/u_rx/u1/U17
+# Loading work.AND4_X1(fast)
+# ** Warning: (vsim-3009) [TSCALE] - Module 'AND4_X1' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_transceiver_top/dut/u_rx/u1/U18
+# Loading work.OAI21_X1(fast)
+# ** Warning: (vsim-3009) [TSCALE] - Module 'OAI21_X1' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_transceiver_top/dut/u_rx/u1/U19
+# Loading work.NOR2_X1(fast)
+# ** Warning: (vsim-3009) [TSCALE] - Module 'NOR2_X1' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_transceiver_top/dut/u_rx/u1/U20
+# Loading work.paritycheck(fast)
+# ** Warning: (vsim-3009) [TSCALE] - Module 'paritycheck' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_transceiver_top/dut/u_rx/u2
+# Loading work.headerdecoder(fast)
+# ** Warning: (vsim-3009) [TSCALE] - Module 'headerdecoder' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_transceiver_top/dut/u_rx/y3
+# Loading instances from ../syn/output/transceiver_top.sdf
+# ** Warning: (vsim-3017) ../syn/output/transceiver_top.v(53): [TFMPC] - Too few port connections. Expected 5, found 4.
+#         Region: /tb_transceiver_top/dut/u_tx/fsm_unit/P_State_reg_1_
+# ** Warning: (vsim-3722) ../syn/output/transceiver_top.v(53): [TFMPC] - Missing connection for port 'Q'.
+# Loading timing data from ../syn/output/transceiver_top.sdf
+# ** Warning: (vsim-3448) ../syn/output/transceiver_top.sdf(1087): Setting negative specify check constraint (-38 ps) to zero.
+# ** Warning: (vsim-3448) ../syn/output/transceiver_top.sdf(1153): Setting negative specify check constraint (-38 ps) to zero.
+# ** Warning: (vsim-3448) ../syn/output/transceiver_top.sdf(1978): Setting negative specify check constraint (-38 ps) to zero.
+# ** Warning: (vsim-3448) ../syn/output/transceiver_top.sdf(2004): Setting negative specify check constraint (-38 ps) to zero.
+# ** Warning: (vsim-3448) ../syn/output/transceiver_top.sdf(2030): Setting negative specify check constraint (-38 ps) to zero.
+# ** Warning: (vsim-3448) ../syn/output/transceiver_top.sdf(2056): Setting negative specify check constraint (-38 ps) to zero.
+# ** Warning: (vsim-3448) ../syn/output/transceiver_top.sdf(2082): Setting negative specify check constraint (-38 ps) to zero.
+# ** Warning: (vsim-3448) ../syn/output/transceiver_top.sdf(2108): Setting negative specify check constraint (-38 ps) to zero.
+# ** Warning: (vsim-3448) ../syn/output/transceiver_top.sdf(2134): Setting negative specify check constraint (-38 ps) to zero.
+# ** Warning: (vsim-3448) ../syn/output/transceiver_top.sdf(2160): Setting negative specify check constraint (-38 ps) to zero.
+# ** Warning: (vsim-3448) ../syn/output/transceiver_top.sdf(2186): Setting negative specify check constraint (-38 ps) to zero.
+# ** Warning: (vsim-3448) ../syn/output/transceiver_top.sdf(2212): Setting negative specify check constraint (-38 ps) to zero.
+# ** Warning: (vsim-3448) ../syn/output/transceiver_top.sdf(2238): Setting negative specify check constraint (-38 ps) to zero.
+# ** Warning: (vsim-3448) ../syn/output/transceiver_top.sdf(2264): Setting negative specify check constraint (-38 ps) to zero.
+# ** Note: (vsim-3587) SDF Backannotation Successfully Completed.
+#    Time: 0 ps  Iteration: 0  Region: /tb_transceiver_top  File: tb_transceiver_top_gls.v
+# log -r /* 
+#  run -all 
+# [PASS] TC1 Normal clean packet
+# [PASS] TC2 1-bit error in header (all 15 bits)
+# [PASS] TC3 1-bit error in payload (all 15 bits)
+# [PASS] t errors in header / payload (all pairs)
+# [PASS] TC5 Payload equals header
+# [PASS] Recovery clean packet after errors
+# ALL TEST CASES PASSED WITH 0 ERRORS.
+# ** Note: $finish    : tb_transceiver_top_gls.v(167)
+#    Time: 7335 ns  Iteration: 1  Instance: /tb_transceiver_top
