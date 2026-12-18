@@ -1,0 +1,242 @@
+
+                                 Formality (R)
+
+               Version L-2016.03-SP1 for linux64 - Apr 13, 2016 
+
+                    Copyright (c) 1988 - 2016 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+            or distribution of this software is strictly prohibited.
+
+  ** Highlights of Formality (R) Version L-2016.03 **
+   - New alternate verification strategies for resolving inconclusive verifications
+   - Automation for deploying alternate strategies
+   - New command to export the mapping of reference to implementation registers
+   - New capability to combine PG and low power information from db libraries with Verilog functional models
+
+   * Please refer to the Formality Release Notes for details and additional enhancements
+
+Build: 4031317
+Hostname: IC_EDA (RHEL64)
+Current time: Fri Dec 18 01:25:05 2026
+
+Loading db file '/home/synopsys/Formality2016/libraries/syn/gtech.db'
+set design "transceiver_top"
+transceiver_top
+set SSLIB "/home/ICer/Shared_Folder/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ss0p95vn40c.db"
+/home/ICer/Shared_Folder/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ss0p95vn40c.db
+set_app_var search_path [list     "/home/ICer/Shared_Folder/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM"     "/home/ICer/syn_45nm_transceiver/rtl"     "/home/ICer/syn_45nm_transceiver/out"]
+/home/ICer/Shared_Folder/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM /home/ICer/syn_45nm_transceiver/rtl /home/ICer/syn_45nm_transceiver/out
+read_db -technology_library [list $SSLIB]
+Loading db file '/home/ICer/Shared_Folder/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ss0p95vn40c.db'
+1
+set_app_var synopsys_auto_setup true
+true
+set rtl_files [lsearch -all -inline -not [glob /home/ICer/syn_45nm_transceiver/rtl/*.v] */tb_*.v]
+/home/ICer/syn_45nm_transceiver/rtl/Hamming_encode.v /home/ICer/syn_45nm_transceiver/rtl/headerdecoder.v /home/ICer/syn_45nm_transceiver/rtl/paritycheck.v /home/ICer/syn_45nm_transceiver/rtl/rx_fsm.v /home/ICer/syn_45nm_transceiver/rtl/top.v /home/ICer/syn_45nm_transceiver/rtl/transceiver_top.v /home/ICer/syn_45nm_transceiver/rtl/tx_fsm.v /home/ICer/syn_45nm_transceiver/rtl/Tx_wrapper.v /home/ICer/syn_45nm_transceiver/rtl/rx_top.v
+read_verilog -container r -libname WORK -05 $rtl_files
+Loading verilog file '/home/ICer/syn_45nm_transceiver/rtl/Hamming_encode.v'
+Loading verilog file '/home/ICer/syn_45nm_transceiver/rtl/headerdecoder.v'
+Loading verilog file '/home/ICer/syn_45nm_transceiver/rtl/paritycheck.v'
+Loading verilog file '/home/ICer/syn_45nm_transceiver/rtl/rx_fsm.v'
+Loading verilog file '/home/ICer/syn_45nm_transceiver/rtl/top.v'
+Loading verilog file '/home/ICer/syn_45nm_transceiver/rtl/transceiver_top.v'
+Loading verilog file '/home/ICer/syn_45nm_transceiver/rtl/tx_fsm.v'
+Loading verilog file '/home/ICer/syn_45nm_transceiver/rtl/Tx_wrapper.v'
+Loading verilog file '/home/ICer/syn_45nm_transceiver/rtl/rx_top.v'
+Current container set to 'r'
+1
+set_top r:/WORK/${design}
+Setting top design to 'r:/WORK/transceiver_top'
+Status:   Elaborating design transceiver_top   ...  
+Status:   Elaborating design tx_top  HDR_DATA=11'h7eb ...  
+Information: Created design named 'tx_top_7eb'. (FE-LINK-13)
+Status:   Elaborating design hamm_encode_11   ...  
+Status:   Elaborating design TX_Fsm  HDR_DATA=11'h7eb ...  
+Information: Created design named 'TX_Fsm_7eb'. (FE-LINK-13)
+Status:   Elaborating design rx_top   ...  
+Status:   Elaborating design rx_fsm   ...  
+Status:   Elaborating design paritycheck   ...  
+Status:   Elaborating design headerdecoder   ...  
+Status:  Implementing inferred operators...
+
+************ Library Checking Summary ************
+Warning:  127 unlinked power cell(s) with no power down functions on outputs.
+Warning:  29 unlinked power cell(s) with no power down function on an ff or latch.
+        Use 'report_libraries -defects all' for more details.
+**************************************************
+
+Top design successfully set to 'r:/WORK/transceiver_top'
+Reference design set to 'r:/WORK/transceiver_top'
+1
+read_verilog -container i -libname WORK -05 "/home/ICer/syn_45nm_transceiver/out/${design}_mapped.v"
+Loading verilog file '/home/ICer/syn_45nm_transceiver/out/transceiver_top_mapped.v'
+Current container set to 'i'
+1
+set_top i:/WORK/${design}
+Setting top design to 'i:/WORK/transceiver_top'
+Status:  Implementing inferred operators...
+
+************ Library Checking Summary ************
+Warning:  127 unlinked power cell(s) with no power down functions on outputs.
+Warning:  29 unlinked power cell(s) with no power down function on an ff or latch.
+        Use 'report_libraries -defects all' for more details.
+**************************************************
+
+Top design successfully set to 'i:/WORK/transceiver_top'
+Implementation design set to 'i:/WORK/transceiver_top'
+1
+match
+Reference design is 'r:/WORK/transceiver_top'
+Implementation design is 'i:/WORK/transceiver_top'
+Status:  Checking designs...
+Status:  Building verification models...
+Status:  Matching...
+    
+*********************************** Matching Results ***********************************    
+ 43 Compare points matched by name    
+ 0 Compare points matched by signature analysis    
+ 0 Compare points matched by topology    
+ 29 Matched primary inputs, black-box outputs    
+ 0(0) Unmatched reference(implementation) compare points    
+ 0(0) Unmatched reference(implementation) primary inputs, black-box outputs    
+****************************************************************************************
+
+1
+set successful [verify]
+Reference design is 'r:/WORK/transceiver_top'
+Implementation design is 'i:/WORK/transceiver_top'
+    
+*********************************** Matching Results ***********************************    
+ 43 Compare points matched by name    
+ 0 Compare points matched by signature analysis    
+ 0 Compare points matched by topology    
+ 29 Matched primary inputs, black-box outputs    
+ 0(0) Unmatched reference(implementation) compare points    
+ 0(0) Unmatched reference(implementation) primary inputs, black-box outputs    
+****************************************************************************************
+
+Status:  Verifying...
+
+***************************** Synopsys Auto Setup Summary ******************************
+
+!!! Synopsys Auto Setup Mode was enabled. !!!
+!!! Verification results are valid assuming the following setup constraints: !!!
+
+### RTL Interpretation Setup
+   set hdlin_ignore_parallel_case false
+   set hdlin_ignore_full_case false
+   set hdlin_error_on_mismatch_message false
+   set hdlin_ignore_embedded_configuration true
+
+### Undriven Signal Handling Setup
+   set verification_set_undriven_signals synthesis
+
+### Test Logic Setup
+   set verification_verify_directly_undriven_output false
+   For details see report_dont_verify_points and report_constants
+
+
+For further details on Synopsys Auto Setup Mode: Type man synopsys_auto_setup
+****************************************************************************************
+
+
+********************************* Verification Results *********************************
+Verification SUCCEEDED
+   ATTENTION: synopsys_auto_setup mode was enabled.
+              See Synopsys Auto Setup Summary for details.
+----------------------------------------------------------
+ Reference design: r:/WORK/transceiver_top
+ Implementation design: i:/WORK/transceiver_top
+ 43 Passing compare points
+----------------------------------------------------------------------------------------
+Matched Compare Points     BBPin    Loop   BBNet     Cut    Port     DFF     LAT   TOTAL
+----------------------------------------------------------------------------------------
+Passing (equivalent)           0       0       0       0      29      14       0      43
+Failing (not equivalent)       0       0       0       0       0       0       0       0
+****************************************************************************************
+1
+if {!$successful} {
+    diagnose
+    analyze_points -failing
+}
+report_passing_points > "passing_points.rpt"
+report_failing_points > "failing_points.rpt"
+report_aborted_points > "aborted_points.rpt"
+report_unverified_points > "unverified_points.rpt"
+report_status > "formality_verification_result.rpt"
+start_gui
+     1  source -echo -verbose fm.tcl
+fm_shell (verify)> match 
+Reference design is 'r:/WORK/transceiver_top'
+Implementation design is 'i:/WORK/transceiver_top'
+
+*********************************** Matching Results ***********************************
+ 43 Compare points matched previously
+ 0 Compare points matched by name
+ 0 Compare points matched by signature analysis
+ 0 Compare points matched by topology
+ 29 Matched primary inputs, black-box outputs
+ 0(0) Unmatched reference(implementation) compare points
+ 0(0) Unmatched reference(implementation) primary inputs, black-box outputs
+****************************************************************************************
+
+1
+fm_shell (verify)> verify -restart 
+Reference design is 'r:/WORK/transceiver_top'
+Implementation design is 'i:/WORK/transceiver_top'
+
+*********************************** Matching Results ***********************************
+ 43 Compare points matched previously
+ 0 Compare points matched by name
+ 0 Compare points matched by signature analysis
+ 0 Compare points matched by topology
+ 29 Matched primary inputs, black-box outputs
+ 0(0) Unmatched reference(implementation) compare points
+ 0(0) Unmatched reference(implementation) primary inputs, black-box outputs
+****************************************************************************************
+
+Status:  Verifying...
+
+***************************** Synopsys Auto Setup Summary ******************************
+
+!!! Synopsys Auto Setup Mode was enabled. !!!
+!!! Verification results are valid assuming the following setup constraints: !!!
+
+### RTL Interpretation Setup
+   set hdlin_ignore_parallel_case false
+   set hdlin_ignore_full_case false
+   set hdlin_error_on_mismatch_message false
+   set hdlin_ignore_embedded_configuration true
+
+### Undriven Signal Handling Setup
+   set verification_set_undriven_signals synthesis
+
+### Test Logic Setup
+   set verification_verify_directly_undriven_output false
+   For details see report_dont_verify_points and report_constants
+
+
+For further details on Synopsys Auto Setup Mode: Type man synopsys_auto_setup
+****************************************************************************************
+
+
+********************************* Verification Results *********************************
+Verification SUCCEEDED
+   ATTENTION: synopsys_auto_setup mode was enabled.
+              See Synopsys Auto Setup Summary for details.
+----------------------------------------------------------
+ Reference design: r:/WORK/transceiver_top
+ Implementation design: i:/WORK/transceiver_top
+ 43 Passing compare points
+----------------------------------------------------------------------------------------
+Matched Compare Points     BBPin    Loop   BBNet     Cut    Port     DFF     LAT   TOTAL
+----------------------------------------------------------------------------------------
+Passing (equivalent)           0       0       0       0      29      14       0      43
+Failing (not equivalent)       0       0       0       0       0       0       0       0
+****************************************************************************************
+1
+1
+1
+fm_shell (verify)> 
