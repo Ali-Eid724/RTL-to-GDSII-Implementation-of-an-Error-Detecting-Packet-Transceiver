@@ -1,0 +1,21 @@
+# --- Synthesis ---
+mkdir -p /home/ahesham/asic_project/syn
+cd /home/ahesham/asic_project/syn
+dc_shell -f syn.tcl | tee syn.log
+
+# --- ModelSim license (run once per account) ---
+echo 'setenv MGLS_LICENSE_FILE /usr/MentorGraphics/modelsim6/license.dat:/usr/local/Mentor/Calibre2011/x86_cal_2011.2_34.26/lic/license.dat' >> ~/.cshrc
+source ~/.cshrc
+
+# --- GLS setup & patches ---
+mkdir -p /home/ahesham/asic_project/sim_gls
+cd /home/ahesham/asic_project/sim_gls
+
+# Patch 1: remove DFFR_X1 line 1708 ng_xbuf reset contention
+cp /home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Verilog/NangateOpenCellLibrary.v ./NangateOpenCellLibrary_local.v
+chmod u+w NangateOpenCellLibrary_local.v
+sed -i '1708s|^|//|' NangateOpenCellLibrary_local.v
+
+# Patch 2: copy testbench and remove HDR_DATA parameter override
+cp ../rtl/tb_transceiver_top.v ./tb_transceiver_top_gls.v
+sed -i 's/#(.HDR_DATA(HDR_DATA))//' tb_transceiver_top_gls.v
