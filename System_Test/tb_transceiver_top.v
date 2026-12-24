@@ -31,8 +31,7 @@ module tb_transceiver_top;
             phase <= 0;
     end
 
-    assign Rx_link_in = Tx_link_out ^
-                        (Tx_busy ? (phase ? payload_error : header_error) : 15'h0000);
+    assign Rx_link_in = Tx_link_out ^ (Tx_busy ? (phase ? payload_error : header_error) : 15'h0000);
 
     // Transceiver under test
     transceiver_top dut (
@@ -85,14 +84,13 @@ module tb_transceiver_top;
             // Header word
             @(posedge clk);
             #1 Tx_start = 0;
-        if (Tx_busy !== 1'b1 || Tx_link_out !== encode(11'h7EB) || Rx_valid !== expected_header_valid || Rx_error !== expected_header_error)
+            if (Tx_busy !== 1'b1 || Tx_link_out !== encode(11'h7EB) || Rx_valid !== expected_header_valid || Rx_error !== expected_header_error)
                 failed = 1;
 
             // Payload word
             @(posedge clk);
             #1;
-        if (Tx_busy !== 1'b1 || Tx_link_out !== encode(data) || Rx_valid !== expected_payload_valid || Rx_error !== expected_payload_error ||
-                Rx_data !== expected_data)
+            if (Tx_busy !== 1'b1 || Tx_link_out !== encode(data) || Rx_valid !== expected_payload_valid || Rx_error !== expected_payload_error || Rx_data !== expected_data)
                 failed = 1;
 
             // Return to idle
@@ -126,7 +124,7 @@ module tb_transceiver_top;
         @(negedge clk);
         rst_n = 1;
 
-        // Required PDF test cases
+        // Required test cases
         test_packet("Normal clean packet", 11'h345,
                     15'h0000, 15'h0000,
                     1, 0, 1, 0, 11'h345);
