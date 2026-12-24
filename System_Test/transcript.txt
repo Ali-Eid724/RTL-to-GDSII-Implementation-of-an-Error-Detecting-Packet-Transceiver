@@ -1,0 +1,120 @@
+cd system
+do run.do
+# 
+# set script_dir [file dirname [file normalize [info script]]]
+# .
+# cd $script_dir
+# 
+# puts ""
+# 
+# puts "============================================================"
+# ============================================================
+# puts " TRANSCEIVER TEST"
+#  TRANSCEIVER TEST
+# puts " Working directory: [pwd]"
+#  Working directory: F:/Senior/ASIC/asic project/RTL/system
+# puts "============================================================"
+# ============================================================
+# 
+# set source_files [list \
+#     ../TX/Hamming_encode.v \
+#     ../TX/tx_fsm.v \
+#     ../TX/Tx_wrapper.v \
+#     ../RX/rx_fsm.v \
+#     ../RX/paritycheck.v \
+#     ../RX/headerdecoder.v \
+#     ../RX/top.v \
+#     transceiver_top.v \
+#     tb_transceiver_top.v \
+# ]
+# ../TX/Hamming_encode.v ../TX/tx_fsm.v ../TX/Tx_wrapper.v ../RX/rx_fsm.v ../RX/paritycheck.v ../RX/headerdecoder.v ../RX/top.v transceiver_top.v tb_transceiver_top.v
+# 
+# foreach source $source_files {
+#     if {![file exists $source]} {
+#         puts "ERROR: Required file not found: $source"
+#         return
+#     }
+# }
+# 
+# Re-create the work library
+# if {[file isdirectory work]} {
+#     vdel -lib work -all
+# }
+# vlib work
+# vmap work work
+# QuestaSim-64 vmap 2021.1 Lib Mapping Utility 2021.01 Jan 19 2021
+# vmap work work 
+# Copying F:/questa setup/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# Compile the RTL
+# puts ""
+# 
+# puts "--- Compiling RTL and testbench ---"
+# --- Compiling RTL and testbench ---
+# vlog -work work \
+#     ../TX/Hamming_encode.v \
+#     ../TX/tx_fsm.v \
+#     ../TX/Tx_wrapper.v \
+#     ../RX/rx_fsm.v \
+#     ../RX/paritycheck.v \
+#     ../RX/headerdecoder.v \
+#     ../RX/top.v \
+#     transceiver_top.v \
+#     tb_transceiver_top.v
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 20:26:30 on Dec 24,2026
+# vlog -reportprogress 300 -work work ../TX/Hamming_encode.v ../TX/tx_fsm.v ../TX/Tx_wrapper.v ../RX/rx_fsm.v ../RX/paritycheck.v ../RX/headerdecoder.v ../RX/top.v transceiver_top.v tb_transceiver_top.v 
+# -- Compiling module hamm_encode_11
+# -- Compiling module TX_Fsm
+# -- Compiling module tx_top
+# -- Compiling module rx_fsm
+# -- Compiling module paritycheck
+# -- Compiling module headerdecoder
+# -- Compiling module rx_top
+# -- Compiling module transceiver_top
+# -- Compiling module tb_transceiver_top
+# 
+# Top level modules:
+# 	tb_transceiver_top
+# End time: 20:26:31 on Dec 24,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# 
+# puts ""
+# 
+# puts "--- Starting tb_transceiver_top ---"
+# --- Starting tb_transceiver_top ---
+# vsim -voptargs=+acc work.tb_transceiver_top
+# vsim -voptargs="+acc" work.tb_transceiver_top 
+# Start time: 20:26:31 on Dec 24,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Note: (vopt-143) Recognized 1 FSM in module "TX_Fsm(fast)".
+# Loading work.tb_transceiver_top(fast)
+# Loading work.transceiver_top(fast)
+# Loading work.tx_top(fast)
+# Loading work.hamm_encode_11(fast)
+# Loading work.TX_Fsm(fast)
+# Loading work.rx_top(fast)
+# Loading work.rx_fsm(fast)
+# Loading work.paritycheck(fast)
+# Loading work.headerdecoder(fast)
+# 
+# view wave
+# .main_pane.wave.interior.cs.body.pw.wf
+# add wave -r sim:/tb_transceiver_top/*
+# 
+# puts ""
+# 
+# puts "--- Running test cases ---"
+# --- Running test cases ---
+# run -all
+# [PASS] Normal clean packet
+# [PASS] One-bit error in header
+# [PASS] One-bit error in payload
+# [PASS] Two-bit error in header
+# [PASS] Two-bit error in payload
+# [PASS] Payload equals header
+# ----------------------------------------
+# All test cases passed.
+# ** Note: $finish    : tb_transceiver_top.v(160)
+#    Time: 206 ns  Iteration: 0  Instance: /tb_transceiver_top
