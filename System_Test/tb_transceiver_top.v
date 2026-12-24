@@ -125,29 +125,17 @@ module tb_transceiver_top;
         rst_n = 1;
 
         // Required test cases
-        test_packet("Normal clean packet", 11'h345,
-                    15'h0000, 15'h0000,
-                    1, 0, 1, 0, 11'h345);
+        test_packet("Normal clean packet", 11'h345, 15'h0000, 15'h0000, 1, 0, 1, 0, 11'h345);
 
-        test_packet("One-bit error in header", 11'h123,
-                    15'h0001, 15'h0000,
-                    0, 1, 0, 1, 11'h000);
+        test_packet("One-bit error in header", 11'h123, 15'h0001, 15'h0000, 0, 1, 0, 1, 11'h000);
 
-        test_packet("One-bit error in payload", 11'h234,
-                    15'h0000, 15'h0001,
-                    1, 0, 0, 1, 11'h000);
+        test_packet("One-bit error in payload", 11'h234, 15'h0000, 15'h0001, 1, 0, 0, 1, 11'h000);
 
-        test_packet("Two-bit error in header", 11'h156,
-                    15'h0003, 15'h0000,
-                    0, 1, 0, 1, 11'h000);
+        test_packet("Two-bit error in header", 11'h156, 15'h0003, 15'h0000, 0, 1, 0, 1, 11'h000);
 
-        test_packet("Two-bit error in payload", 11'h267,
-                    15'h0000, 15'h0003,
-                    1, 0, 0, 1, 11'h000);
+        test_packet("Two-bit error in payload", 11'h267, 15'h0000, 15'h0003, 1, 0, 0, 1, 11'h000);
 
-        test_packet("Payload equals header", 11'h7EB,
-                    15'h0000, 15'h0000,
-                    1, 0, 1, 0, 11'h7EB);
+        test_packet("Payload equals header", 11'h7EB, 15'h0000, 15'h0000, 1, 0, 1, 0, 11'h7EB);
 
         $display("----------------------------------------");
         if (errors == 0)
