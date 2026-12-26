@@ -20,3 +20,8 @@ cd /home/ahesham/ASICfullProject/sim_gls
 cp /home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Verilog/NangateOpenCellLibrary.v ./NangateOpenCellLibrary_local.v
 chmod u+w NangateOpenCellLibrary_local.v
 sed -i '1708s|^|//|' NangateOpenCellLibrary_local.v
+
+# Create and run GLS
+cd /home/ahesham/ASICfullProject/sim_gls
+gedit run_all_gls.tcl &
+vsim -l gls.log -do run_all_gls.tcl
