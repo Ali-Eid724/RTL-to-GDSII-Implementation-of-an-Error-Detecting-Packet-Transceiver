@@ -25,3 +25,4 @@ sed -i '1708s|^|//|' NangateOpenCellLibrary_local.v
 cd /home/ahesham/ASICfullProject/sim_gls
 gedit run_all_gls.tcl &
 vsim -l gls.log -do run_all_gls.tcl
+grep "RISE at" gls.log > delays.txt
