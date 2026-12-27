@@ -1,6 +1,6 @@
 # Synthesis folder
-mkdir -p /home/ahesham/ASICfullProject/syn
-cd /home/ahesham/ASICfullProject/syn
+mkdir -p /home/ahesham/AsicProject/syn
+cd /home/ahesham/AsicProject/syn
 
 # Edit syn.tcl
 gedit syn.tcl &
@@ -13,8 +13,8 @@ echo 'setenv MGLS_LICENSE_FILE /usr/MentorGraphics/modelsim6/license.dat:/usr/lo
 source ~/.cshrc
 
 # GLS folder
-mkdir -p /home/ahesham/ASICfullProject/sim_gls
-cd /home/ahesham/ASICfullProject/sim_gls
+mkdir -p /home/ahesham/AsicProject/sim_gls
+cd /home/ahesham/AsicProject/sim_gls
 
 # Patch Nangate library
 cp /home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Verilog/NangateOpenCellLibrary.v ./NangateOpenCellLibrary_local.v
@@ -22,7 +22,7 @@ chmod u+w NangateOpenCellLibrary_local.v
 sed -i '1708s|^|//|' NangateOpenCellLibrary_local.v
 
 # Create and run GLS
-cd /home/ahesham/ASICfullProject/sim_gls
+cd /home/ahesham/AsicProject/sim_gls
 gedit run_all_gls.tcl &
 vsim -l gls.log -do run_all_gls.tcl
 grep "RISE at" gls.log > delays.txt
