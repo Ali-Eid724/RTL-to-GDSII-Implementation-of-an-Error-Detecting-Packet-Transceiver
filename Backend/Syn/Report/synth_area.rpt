@@ -1,0 +1,31 @@
+Warning: Design 'transceiver_top' has '3' unresolved references. For more detailed information, use the "link" command. (UID-341)
+ 
+****************************************
+Report : area
+Design : transceiver_top
+Version: G-2012.06-SP2
+Date   : Fri Dec  7 10:18:01 2018
+****************************************
+
+Information: Updating design information... (UID-85)
+Library(s) Used:
+
+    NangateOpenCellLibrary_ss0p95v125c (File: /home/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12/lib/Front_End/Liberty/NLDM/NangateOpenCellLibrary_ss0p95v125c.db)
+
+Number of ports:                           58
+Number of nets:                            58
+Number of cells:                            2
+Number of combinational cells:              0
+Number of sequential cells:                 0
+Number of macros:                           0
+Number of buf/inv:                          0
+Number of references:                       2
+
+Combinational area:        106.666000
+Buf/Inv area:               16.226000
+Noncombinational area:      74.480002
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:           181.146002
+Total area:                 undefined
+1

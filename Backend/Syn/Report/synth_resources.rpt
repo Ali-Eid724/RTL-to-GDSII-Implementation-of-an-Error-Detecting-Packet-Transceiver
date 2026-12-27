@@ -1,0 +1,16 @@
+Warning: Design 'transceiver_top' has '3' unresolved references. For more detailed information, use the "link" command. (UID-341)
+ 
+****************************************
+Report : resources
+Design : transceiver_top
+Version: G-2012.06-SP2
+Date   : Fri Dec  7 10:18:01 2018
+****************************************
+
+
+No resource sharing information to report.
+
+No implementations to report
+
+No multiplexors to report
+1
