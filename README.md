@@ -5,7 +5,7 @@ ASIC Design and Automation (Fall 2026) – Ain Shams University, Faculty of Engi
 Physical-layer **15-bit fixed-frame Hamming (15,11) transceiver**, from RTL to GDSII
 (Synopsys flow, 45 nm Nangate PDK).
 
-**Team:** _<name 1>, <name 2>, <name 3>, <name 4>_
+
 
 ---
 
