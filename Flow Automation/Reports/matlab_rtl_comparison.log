@@ -1,0 +1,98 @@
+Reading pref.tcl
+
+# 2021.1
+
+# do {F:/Senior/ASIC/asic project/ASIC_Project_Bonus_Part2/ASIC_Project_Bonus_Part2/RTL/bonus/run_batch.do}
+# 
+# Use the working directory provided by main.tcl
+# puts "Working directory: [pwd]"
+Working directory: F:/Senior/ASIC/asic project/ASIC_Project_Bonus_Part2/ASIC_Project_Bonus_Part2/RTL/bonus
+# 
+# if {![file exists matlab_vectors.txt]} {
+#     puts "ERROR: matlab_vectors.txt not found. Run transceiver.m in MATLAB first."
+#     quit -code 1
+# }
+# 
+# catch {quit -sim}
+# 0
+# catch {vdel -lib work -all}
+# 0
+# vlib work
+# vmap work work
+# QuestaSim-64 vmap 2021.1 Lib Mapping Utility 2021.01 Jan 19 2021
+# vmap work work 
+# Modifying modelsim.ini
+# 
+# vlog -work work \
+#     Hamming_encode.v \
+#     tx_fsm.v \
+#     Tx_wrapper.v \
+#     rx_fsm.v \
+#     paritycheck.v \
+#     headerdecoder.v \
+#     top.v \
+#     transceiver_top.v \
+#     tb_transceiver_top.v
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 10:27:51 on Dec 28,2026
+# vlog -work work Hamming_encode.v tx_fsm.v Tx_wrapper.v rx_fsm.v paritycheck.v headerdecoder.v top.v transceiver_top.v tb_transceiver_top.v 
+# -- Compiling module hamm_encode_11
+# -- Compiling module TX_Fsm
+# -- Compiling module tx_top
+# -- Compiling module rx_fsm
+# -- Compiling module paritycheck
+# -- Compiling module headerdecoder
+# -- Compiling module rx_top
+# -- Compiling module transceiver_top
+# -- Compiling module tb_transceiver_top
+# 
+# Top level modules:
+# 	tb_transceiver_top
+# End time: 10:27:51 on Dec 28,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -onfinish stop -voptargs=+acc work.tb_transceiver_top
+# vsim -onfinish stop -voptargs="+acc" work.tb_transceiver_top 
+# Start time: 10:27:51 on Dec 28,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Note: (vopt-143) Recognized 1 FSM in module "TX_Fsm(fast)".
+# //  Questa Sim-64
+# //  Version 2021.1 win64 Jan 19 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading work.tb_transceiver_top(fast)
+# Loading work.transceiver_top(fast)
+# Loading work.tx_top(fast)
+# Loading work.hamm_encode_11(fast)
+# Loading work.TX_Fsm(fast)
+# Loading work.rx_top(fast)
+# Loading work.rx_fsm(fast)
+# Loading work.paritycheck(fast)
+# Loading work.headerdecoder(fast)
+# run -all
+# [PASS] test vector 1
+# [PASS] test vector 2
+# [PASS] test vector 3
+# [PASS] test vector 4
+# [PASS] test vector 5
+# [PASS] test vector 6
+# ----------------------------------------
+# MATLAB vectors read: 6
+# PASS: RTL results match the golden model.
+# ** Note: $finish    : tb_transceiver_top.v(194)
+#    Time: 206 ns  Iteration: 0  Instance: /tb_transceiver_top
+# Break in Module tb_transceiver_top at tb_transceiver_top.v line 194
+# Stopped at tb_transceiver_top.v line 194
+# quit -f
+# End time: 10:27:57 on Dec 28,2026, Elapsed time: 0:00:06
+# Errors: 0, Warnings: 0

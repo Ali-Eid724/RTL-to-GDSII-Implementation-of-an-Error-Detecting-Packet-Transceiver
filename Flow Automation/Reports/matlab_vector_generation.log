@@ -1,0 +1,10 @@
+MATLAB golden-model results:
+TC1 Clean packet             TX_HDR=7EBE TX_PAY=3459 | H(V,E)=(1,0) P(V,E)=(1,0) RX_DATA=345
+TC2 1-bit header error       TX_HDR=7EBE TX_PAY=1234 | H(V,E)=(0,1) P(V,E)=(0,1) RX_DATA=000
+TC3 1-bit payload error      TX_HDR=7EBE TX_PAY=2342 | H(V,E)=(1,0) P(V,E)=(0,1) RX_DATA=000
+TC4 2-bit header error       TX_HDR=7EBE TX_PAY=1563 | H(V,E)=(0,1) P(V,E)=(0,1) RX_DATA=000
+TC5 2-bit payload error      TX_HDR=7EBE TX_PAY=2674 | H(V,E)=(1,0) P(V,E)=(0,1) RX_DATA=000
+TC6 Payload equals header    TX_HDR=7EBE TX_PAY=7EBE | H(V,E)=(1,0) P(V,E)=(1,0) RX_DATA=7EB
+---------------------------------------------------------------
+Created matlab_vectors.txt with 6 test vectors.
+this file is input to tb_transceiver_top.v.

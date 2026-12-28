@@ -1,0 +1,9 @@
+ASIC PROJECT AUTOMATION SUMMARY
+Project: F:/Senior/ASIC/asic project/ASIC_Project_Bonus_Part2/ASIC_Project_Bonus_Part2
+PDK root: F:/standard_cell_libraries/standard_cell_libraries/NangateOpenCellLibrary_PDKv1_3_v2010_12
+Started: Mon Dec 28 11:19:43 +0200 2026
+----------------------------------------------------------------------------------------------------
+synth              | FAILED   | 2026-12-28 11:19:43 | Cannot find 'dc_shell'. Set DC_SHELL_CMD to the full executable path or add it to PATH.
+----------------------------------------------------------------------------------------------------
+Finished: Mon Dec 28 11:19:43 +0200 2026
+Overall status: FAILED
