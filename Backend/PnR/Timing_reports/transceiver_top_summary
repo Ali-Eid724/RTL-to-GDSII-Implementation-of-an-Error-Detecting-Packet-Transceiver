@@ -1,0 +1,7 @@
+Corner         | OpCond     | Setup Slack  | Status   | Hold Slack   | Status  
+------------------------------------------------------------------------------
+ss0p95v125c    | slow       | 0.2519 ns    | MET      | 0.2996 ns    | MET     
+ss0p95vn40c    | worst_low  | 1.2859 ns    | MET      | 0.0502 ns    | MET     
+tt1p1v25c      | typical    | 1.2546 ns    | MET      | 0.0651 ns    | MET     
+ff1p25v0c      | fast       | 1.4322 ns    | MET      | 0.0161 ns    | MET     
+ff1p25vn40c    | low_temp   | 1.4834 ns    | MET      | 0.0004 ns    | MET     
