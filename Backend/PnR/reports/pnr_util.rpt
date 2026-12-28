@@ -1,0 +1,77 @@
+----------------------------------------
+Report  : report_design_physical
+          -utilization
+Date    : Wed Dec  5 17:59:56 2018
+Version : G-2012.06-ICC-SP2
+--------------------------------------------------------------------------------
+                            UTILIZATION INFORMATION
+--------------------------------------------------------------------------------
+BLOCKAGES SECTION
+-----------------
+BLK Type           Count  Area(um^2)   AreaOutsideCore(um^2)
+                                                           BlockedSites(unit)
+Hard Placement Blockage
+                       0        0.00        0.00           0
+Soft Placement Blockage
+                       0        0.00        0.00           ---
+Partial Placement Blockage
+                       0        0.00        0.00           ---
+Macro Cell             0        0.00        0.00           0
+Pad Cell               0        0.00        0.00           0
+Fixed Standard Cell
+                       2        2.39        0.00           9
+Hard Keepout Margin Derived
+                       0        0.00        0.00           0
+Soft Keepout Margin Derived
+                       0        0.00        0.00           ---
+Complete PNet        ---        0.00        0.00           0
+Partial PNet         ---        0.00        0.00           ---
+Voltage Area Guardband
+                       0        0.00        0.00           0
+Exclusive Movebound Guardband
+                       0        0.00        0.00           ---
+Hard Keepout Distance Blockage
+                       0        0.00        0.00           0
+Chimney Area         ---        0.00        0.00           0
+
+CELL INSTANCE SECTION
+---------------------
+
+ Cell Instance Type       Count           Area
+  Placed Cells              261         300.05
+    Fixed Cells               0           0.00
+    Soft Fixed Cells          0           0.00
+  Unplaced Cells              0           0.00
+
+UTILIZATION RATIOS
+------------------
+Chip area           : 641.33
+Core area           : 300.05
+  SiteRow area      : 300.05
+Cell/Core Ratio     : 100%
+Cell/Chip Ratio     : 46.7854%
+(A) Logical cell sites (non-fixed) :         1041
+(B) Logical cell sites (fixed) :            9
+(C) All blocked sites :            9
+(D) Total core sites :         1128
+Cell Utilization(non-fixed) = 93.03% (A) / (D - C)
+                                              (1041) / (1128 - 9)
+Cell Utilization(non-fixed + fixed) = 93.09% (A + B) / (D - (C - B))
+                                              (1041 + 9) / (1128 - (9 - 9))
+Blockage Percentage = 0.80% (C) / (D)
+                                              (9) / (1128)
+
+PNET OPTIONS INFORMATION
+------------------------
+Layer     Blockage MinWidth  MinHeight Via_additive    Density   DER minWidth
+                                                                            DER minHeight
+metal1    none        ---       ---    Via additive     ---         ---        ---
+metal2    none        ---       ---    Via additive     ---         ---        ---
+metal3    none        ---       ---    Via additive     ---         ---        ---
+metal4    none        ---       ---    Via additive     ---         ---        ---
+metal5    none        ---       ---    Via additive     ---         ---        ---
+metal6    none        ---       ---    Via additive     ---         ---        ---
+metal7    none        ---       ---    Via additive     ---         ---        ---
+metal8    none        ---       ---    Via additive     ---         ---        ---
+metal9    none        ---       ---    Via additive     ---         ---        ---
+metal10   none        ---       ---    Via additive     ---         ---        ---

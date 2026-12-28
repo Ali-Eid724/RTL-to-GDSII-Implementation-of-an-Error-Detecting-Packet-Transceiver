@@ -1,0 +1,147 @@
+Information: Updating graph... (UID-83)
+
+************************************************************
+SI options:
+Delta Delay Computation:           true
+Static Noise Computation:          true
+Timing window analysis for SI:     true
+Reselection in timing window:      false
+Min Delta Delay for SI:            true
+Analysis Effort:                   medium
+Max Transition Mode:               normal_slew
+Static Noise Thresholds:           0.35 (0.33V) above low
+                                   0.35 (0.33V) below high
+Route xtalk prevention:            true
+Route xtalk prevention threshold:  0.35
+************************************************************
+
+
+  Loading design 'transceiver_top'
+
+
+
+
+Information: Library Manufacturing Grid(GridResolution) : 5
+Information: Time Unit from Milkyway design library: 'ns' 
+Information: Design Library and main library timing units are matched - 1.000 ns. 
+Information: Resistance Unit from Milkyway design library: 'kohm' 
+Warning: Mismatch in the main library and the Milkyway library resistance units. In the main library it is 1000.000 kohm and in the Milkyway design library it is 1.000 kohm. Check and correct the resistance units in the .tf and .db files. (PSYN-476)
+Information: Capacitance Unit from Milkyway design library: 'ff' 
+Information: Design Library and main library capacitance units are matched - 0.001 pf. 
+Information: The distance unit in Capacitance and Resistance is 1 micron. (RCEX-007)
+Information: The RC model used is detail route TLU+. (RCEX-015)
+Information: Start mixed mode parasitic extraction. (RCEX-023)
+Information: Start rc extraction...
+Memory usage for extraction task 103 Mbytes -- main task 233 Mbytes.
+Information: Parasitic source is LPE. (RCEX-040)
+Information: Parasitic mode is RealRC. (RCEX-041)
+Information: Using virtual shield extraction. (RCEX-081)
+Information: Extraction mode is MIN_MAX. (RCEX-042)
+Information: Extraction derate is -40/25/125. (RCEX-043)
+Information: Coupling capacitances are explicitly created. (RCEX-044)
+Information: Start back annotation for parasitic extraction. (RCEX-023)
+Information: End back annotation for parasitic extraction. (RCEX-023)
+Information: Start timing update for parasitic extraction. (RCEX-023)
+Information: End timing update for parasitic extraction. (RCEX-023)
+Information: End parasitic extraction. (RCEX-023)
+Information: Updating design information... (UID-85)
+
+************************************************************
+SI options:
+Delta Delay Computation:           true
+Static Noise Computation:          true
+Timing window analysis for SI:     true
+Reselection in timing window:      false
+Min Delta Delay for SI:            true
+Analysis Effort:                   medium
+Max Transition Mode:               normal_slew
+Static Noise Thresholds:           0.35 (0.33V) above low
+                                   0.35 (0.33V) below high
+Route xtalk prevention:            true
+Route xtalk prevention threshold:  0.35
+************************************************************
+
+Information: Input delay ('fall') on clock port 'clk' will be added to the clock's propagated skew. (TIM-112)
+Information: Input delay ('rise') on clock port 'clk' will be added to the clock's propagated skew. (TIM-112)
+Information: Input delay ('rise') on clock port 'clk' will be added to the clock's propagated skew. (TIM-112)
+Information: Input delay ('fall') on clock port 'clk' will be added to the clock's propagated skew. (TIM-112)
+Information: Total 254 nets in the design, 223 nets have timing window. (TIM-180)
+Information: Input delay ('fall') on clock port 'clk' will be added to the clock's propagated skew. (TIM-112)
+Information: Input delay ('rise') on clock port 'clk' will be added to the clock's propagated skew. (TIM-112)
+Information: Input delay ('rise') on clock port 'clk' will be added to the clock's propagated skew. (TIM-112)
+Information: Input delay ('fall') on clock port 'clk' will be added to the clock's propagated skew. (TIM-112)
+
+Information: Checking generated_clocks...
+
+Information: Checking loops...
+
+Information: Checking no_input_delay...
+
+Information: Checking unconstrained_endpoints...
+
+Information: Checking pulse_clock_cell_type...
+
+Information: Checking no_driving_cell...
+Warning: there are 28 input ports without driving cell specified. (TIM-210)
+--------------------
+Tx_data[1]
+Tx_data[0]
+Tx_data[9]
+Tx_data[8]
+Tx_data[7]
+Tx_data[6]
+Tx_data[5]
+Tx_data[4]
+Tx_data[3]
+Tx_data[2]
+Tx_data[10]
+Rx_link_in[7]
+Rx_link_in[6]
+Rx_link_in[5]
+Rx_link_in[4]
+Rx_link_in[3]
+Rx_link_in[2]
+Rx_link_in[1]
+Rx_link_in[0]
+Rx_link_in[14]
+Rx_link_in[13]
+Rx_link_in[12]
+Rx_link_in[11]
+Rx_link_in[10]
+Rx_link_in[9]
+Rx_link_in[8]
+Tx_start
+rst_n
+
+Information: Checking partial_input_delay...
+Warning: there are 28 input ports that only have partial input delay specified. (TIM-212)
+--------------------
+Tx_data[1]
+Tx_data[0]
+Tx_data[9]
+Tx_data[8]
+Tx_data[7]
+Tx_data[6]
+Tx_data[5]
+Tx_data[4]
+Tx_data[3]
+Tx_data[2]
+Tx_data[10]
+Rx_link_in[7]
+Rx_link_in[6]
+Rx_link_in[5]
+Rx_link_in[4]
+Rx_link_in[3]
+Rx_link_in[2]
+Rx_link_in[1]
+Rx_link_in[0]
+Rx_link_in[14]
+Rx_link_in[13]
+Rx_link_in[12]
+Rx_link_in[11]
+Rx_link_in[10]
+Rx_link_in[9]
+Rx_link_in[8]
+Tx_start
+rst_n
+1
