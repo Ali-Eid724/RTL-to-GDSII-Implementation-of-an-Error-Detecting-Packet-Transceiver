@@ -1,0 +1,64 @@
+{F:/Senior/ASIC/asic project/RTL/bonus/Hamming_encode.v} {1 {vlog -work work -vopt -stats=none {F:/Senior/ASIC/asic project/RTL/bonus/Hamming_encode.v}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module hamm_encode_11
+
+Top level modules:
+	hamm_encode_11
+
+} {} {}} {F:/Senior/ASIC/asic project/RTL/bonus/headerdecoder.v} {1 {vlog -work work -vopt -stats=none {F:/Senior/ASIC/asic project/RTL/bonus/headerdecoder.v}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module headerdecoder
+
+Top level modules:
+	headerdecoder
+
+} {} {}} {F:/Senior/ASIC/asic project/RTL/bonus/paritycheck.v} {1 {vlog -work work -vopt -stats=none {F:/Senior/ASIC/asic project/RTL/bonus/paritycheck.v}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module paritycheck
+
+Top level modules:
+	paritycheck
+
+} {} {}} {F:/Senior/ASIC/asic project/RTL/bonus/rx_fsm.v} {1 {vlog -work work -vopt -stats=none {F:/Senior/ASIC/asic project/RTL/bonus/rx_fsm.v}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module rx_fsm
+
+Top level modules:
+	rx_fsm
+
+} {} {}} {F:/Senior/ASIC/asic project/RTL/bonus/top.v} {1 {vlog -work work -vopt -stats=none {F:/Senior/ASIC/asic project/RTL/bonus/top.v}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module rx_top
+
+Top level modules:
+	rx_top
+
+} {} {}} {F:/Senior/ASIC/asic project/RTL/bonus/transceiver_top.v} {1 {vlog -work work -vopt -stats=none {F:/Senior/ASIC/asic project/RTL/bonus/transceiver_top.v}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module transceiver_top
+
+Top level modules:
+	transceiver_top
+
+} {} {}} {F:/Senior/ASIC/asic project/RTL/bonus/Tx_wrapper.v} {1 {vlog -work work -vopt -stats=none {F:/Senior/ASIC/asic project/RTL/bonus/Tx_wrapper.v}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module tx_top
+
+Top level modules:
+	tx_top
+
+} {} {}} {F:/Senior/ASIC/asic project/RTL/bonus/tx_fsm.v} {1 {vlog -work work -vopt -stats=none {F:/Senior/ASIC/asic project/RTL/bonus/tx_fsm.v}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module TX_Fsm
+
+Top level modules:
+	TX_Fsm
+
+} {} {}} {F:/Senior/ASIC/asic project/RTL/bonus/tb_transceiver_top.v} {1 {vlog -work work -vopt -stats=none {F:/Senior/ASIC/asic project/RTL/bonus/tb_transceiver_top.v}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module tb_transceiver_top
+
+Top level modules:
+	tb_transceiver_top
+
+} {} {}}
