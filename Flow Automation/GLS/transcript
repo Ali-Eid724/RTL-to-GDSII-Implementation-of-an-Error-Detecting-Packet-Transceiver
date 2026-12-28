@@ -1,0 +1,5 @@
+# do run_all_gls.tcl
+# 
+# set script_dir [file dirname [file normalize [info script]]]
+# F:/mtitcl/vsim
+# cd $script_dir
