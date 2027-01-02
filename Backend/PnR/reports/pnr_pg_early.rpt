@@ -1,0 +1,10 @@
+Create error cell transceiver_top.err ...
+Checking [VSS]:
+	There are no floating shapes
+	ERROR: There are 173 floating pins
+Checking [VDD]:
+	There are no floating shapes
+	ERROR: There are 173 floating pins
+Checked 2 nets, 2 have Errors
+Update error cell ...
+1
